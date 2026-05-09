@@ -1,95 +1,102 @@
 ---
-type: concept
+type: recipe
 title: Stuffed Peppers
-source: https://www.wellplated.com/vegan-stuffed-peppers/
+source: 'https://www.wellplated.com/vegan-stuffed-peppers/'
 ingredients:
-- name: large bell peppers, halved
-  quantity: 6
-  unit: None
-  canonical: bell peppers, halved
-- name: large seeds removed
-  quantity: 6
-  unit: None
-  canonical: seeds removed
-- name: quinoa
-  quantity: 1
-  unit: cup
-  canonical: quinoa
-  description: uncooked
-- name: black beans
-  quantity: 1
-  unit: can
-  canonical: black bean
-- name: corn kernels
-  quantity: 1
-  unit: cup
-  canonical: corn kernel
-  note: fresh, frozen, or canned; or canned)
-- name: tomatoes
-  quantity: 1
-  unit: can
-  canonical: tomatoes
-- name: onion
-  quantity: None
-  unit: None
-  canonical: onion
-  description: diced
-- name: garlic
-  quantity: 2
-  unit: clove
-  canonical: garlic
-  description: minced
-- name: olive oil
-  quantity: 1
-  unit: tbsp
-  canonical: olive oil
-  optional: false
-- name: cumin
-  quantity: 1
-  unit: tsp
-  canonical: cumin
-  optional: false
-- name: chili powder
-  quantity: 1
-  unit: tsp
-  canonical: chili powder
-  optional: false
-- name: bell pepper
-  quantity: ½
-  unit: tsp
-  canonical: bell pepper
-- name: cayenne
-  quantity: ¼
-  unit: tsp
-  canonical: cayenne
-  note: optional
-  optional: true
-- name: salt
-  quantity: None
-  unit: None
-  canonical: salt
-  optional: false
-- name: black pepper
-  quantity: None
-  unit: None
-  canonical: black pepper
-  optional: false
-- name: vegan cheese
-  quantity: ½
-  unit: cup
-  canonical: vegan cheese
-  note: optional
-  optional: true
-- name: cilantro
-  quantity: None
-  unit: None
-  canonical: cilantro
-  optional: false
-- name: lime wedges
-  quantity: None
-  unit: None
-  canonical: lime wedges
+  - name: 'bell peppers, halved'
+    unit: None
+    category: produce
+    quantity: 6
+    canonical: 'bell peppers, halved'
+  - name: seeds removed
+    unit: None
+    category: other
+    quantity: 6
+    canonical: seeds removed
+  - name: quinoa
+    unit: cup
+    category: grain
+    quantity: 1
+    canonical: quinoa
+  - name: black bean
+    unit: can
+    category: protein
+    quantity: 1
+    canonical: black bean
+  - name: corn kernel
+    unit: cup
+    category: grain
+    quantity: 1
+    canonical: corn kernel
+  - name: tomatoes
+    unit: can
+    category: produce
+    quantity: 1
+    canonical: tomatoes
+  - name: onion
+    unit: None
+    category: produce
+    quantity: None
+    canonical: onion
+  - name: garlic
+    unit: clove
+    category: produce
+    quantity: 2
+    canonical: garlic
+  - name: olive oil
+    unit: tbsp
+    category: oil_fat
+    quantity: 1
+    canonical: olive oil
+  - name: cumin
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: cumin
+  - name: chili powder
+    unit: tsp
+    category: produce
+    quantity: 1
+    canonical: chili powder
+  - name: bell pepper
+    unit: tsp
+    category: produce
+    quantity: ½
+    canonical: bell pepper
+  - name: cayenne
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: cayenne
+  - name: salt
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: salt
+  - name: black pepper
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: black pepper
+  - name: vegan cheese
+    unit: cup
+    category: dairy_alt
+    quantity: ½
+    canonical: vegan cheese
+  - name: cilantro
+    unit: None
+    category: produce
+    quantity: None
+    canonical: cilantro
+  - name: lime wedges
+    unit: None
+    category: other
+    quantity: None
+    canonical: lime wedges
+tags:
+  - Stew
 ---
+
 # Stuffed Peppers
 
 ## Instructions
@@ -104,4 +111,3 @@ ingredients:
 8. **Bake:** Cover dish with foil. Bake 35-40 min until peppers are tender
 9. **Optional cheese:** Remove foil, sprinkle vegan cheese on top. Bake uncovered 5 min more until melted
 10. **Serve:** Garnish with cilantro, lime wedges on the side
-

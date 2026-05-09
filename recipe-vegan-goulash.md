@@ -1,34 +1,118 @@
 ---
-type: concept
+type: recipe
 title: Vegan Goulash (American)
+source: 'https://lovingitvegan.com/vegan-goulash/'
+ingredients:
+  - name: olive oil
+    unit: tbsp
+    category: oil_fat
+    quantity: 2
+    canonical: olive oil
+  - name: onion
+    unit: None
+    category: produce
+    quantity: None
+    canonical: onion
+  - name: garlic
+    unit: clove
+    category: produce
+    quantity: 2
+    canonical: garlic
+  - name: basil
+    unit: tsp
+    category: produce
+    quantity: ¼
+    canonical: basil
+  - name: oregano
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: oregano
+  - name: parsley
+    unit: tsp
+    category: produce
+    quantity: ¼
+    canonical: parsley
+  - name: rosemary
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: rosemary
+  - name: thyme
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: thyme
+  - name: garlic powder
+    unit: tsp
+    category: produce
+    quantity: ¼
+    canonical: garlic powder
+  - name: chili flakes
+    unit: tsp
+    category: produce
+    quantity: ⅛
+    canonical: chili flakes
+  - name: marinara sauce
+    unit: ml
+    category: pantry
+    quantity: 480
+    canonical: marinara sauce
+  - name: vegan beef stock
+    unit: ml
+    category: pantry
+    quantity: 480
+    canonical: vegan beef stock
+  - name: tomatoes
+    unit: g
+    category: produce
+    quantity: 400
+    canonical: tomatoes
+  - name: tomato paste
+    unit: tbsp
+    category: produce
+    quantity: 3
+    canonical: tomato paste
+  - name: green bell pepper
+    unit: None
+    category: produce
+    quantity: 1
+    canonical: green bell pepper
+  - name: bay leaves
+    unit: None
+    category: pantry
+    quantity: 2
+    canonical: bay leaves
+  - name: pasta
+    unit: g
+    category: grain
+    quantity: 226
+    canonical: pasta
+  - name: sugar
+    unit: tbsp
+    category: pantry
+    quantity: 1
+    canonical: sugar
+  - name: vegan cheese
+    unit: g
+    category: dairy_alt
+    quantity: 60
+    canonical: vegan cheese
+  - name: salt
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: salt
+  - name: ground black pepper
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: ground black pepper
+tags:
+  - Stew
 ---
 
 # Vegan Goulash (American)
-
-## Source
-https://lovingitvegan.com/vegan-goulash/
-
-## Ingredients
-- 2 Tbsp olive oil
-- 1 large onion, chopped
-- 2 cloves garlic, crushed
-- ¼ tsp dried basil
-- ¼ tsp dried oregano
-- ¼ tsp dried parsley
-- ¼ tsp dried rosemary
-- ¼ tsp dried thyme
-- ¼ tsp garlic powder
-- ⅛ tsp red pepper flakes
-- 480ml marinara sauce (2 cups)
-- 480ml vegan beef stock (2 cups) — or vegetable stock
-- 400g canned chopped tomatoes (14 oz)
-- 3 Tbsp tomato paste
-- 1 medium green bell pepper, chopped
-- 2 bay leaves
-- 226g elbow macaroni, uncooked (2 cups / 8 oz)
-- 1 Tbsp light brown sugar
-- 60g vegan mozzarella, shredded (½ cup) — optional
-- Sea salt and ground black pepper to taste
 
 ## Instructions
 1. **TVP prep:** Add TVP to bowl, pour boiling vegan beef stock over it. Stir, let sit 5–10 min.
@@ -41,11 +125,3 @@ https://lovingitvegan.com/vegan-goulash/
 8. Remove bay leaves. Add brown sugar, mix.
 9. Turn off heat, add vegan cheese on top, cover 5 min until melted.
 10. Season with salt and pepper. Serve topped with fresh parsley.
-
-## Tips & Notes
-- **Serves 6.** One-pot comfort food, hearty and filling.
-- **TVP:** Textured vegetable protein, ~1 cup dry. Can sub with ~450g rehydrated vegan ground beef.
-- **Oil-free:** Sauté onion in water/stock instead of oil.
-- **Gluten-free:** Use GF pasta.
-- **Fridge:** 4–5 days. **Freezer:** 3 months.
-- Nutrition per serve: 399 kcal, 60g carbs, 23g protein, 8g fat.

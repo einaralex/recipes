@@ -1,25 +1,64 @@
 ---
-type: concept
+type: recipe
 title: 'Sætkartöflusúpa með kókosmjólk, rauðu karrí og hnetusmjöri'
+source: >-
+  https://www.veganistur.is/blogg/2022/4/6/vegan-saetkartoflusupa-med-raudu-karri-kokosmjolk-og-hnetusmjori
+ingredients:
+  - name: sweet potatoes
+    unit: None
+    category: grain
+    quantity: None
+    canonical: sweet potatoes
+  - name: carrot
+    unit: None
+    category: produce
+    quantity: None
+    canonical: carrot
+  - name: onion
+    unit: None
+    category: produce
+    quantity: None
+    canonical: onion
+  - name: garlic
+    unit: None
+    category: produce
+    quantity: None
+    canonical: garlic
+  - name: ginger
+    unit: None
+    category: produce
+    quantity: None
+    canonical: ginger
+  - name: chili
+    unit: None
+    category: produce
+    quantity: None
+    canonical: chili
+  - name: coconut milk
+    unit: None
+    category: produce
+    quantity: None
+    canonical: coconut milk
+  - name: rautt karrí
+    unit: None
+    category: other
+    quantity: None
+    canonical: rautt karrí
+  - name: peanut butter
+    unit: None
+    category: oil_fat
+    quantity: None
+    canonical: peanut butter
+  - name: lime
+    unit: None
+    category: produce
+    quantity: None
+    canonical: lime
+tags:
+  - Soup
 ---
 
 # Sætkartöflusúpa með kókosmjólk, rauðu karrí og hnetusmjöri
-(Sweet Potato Soup with Coconut Milk, Red Curry and Peanut Butter)
-
-## Source
-https://www.veganistur.is/blogg/2022/4/6/vegan-saetkartoflusupa-med-raudu-karri-kokosmjolk-og-hnetusmjori
-
-## Ingredients
-- Sætar kartöflur (sweet potatoes)
-- Gulrætur (carrots)
-- Laukur (onion)
-- Hvítlaukur (garlic)
-- Engifer (ginger)
-- Chili
-- Kókosmjólk (coconut milk)
-- Rautt karrí (red curry paste/powder)
-- Hnetusmjör (peanut butter)
-- Lime
 
 ## Instructions
 1. Sauté the aromatics and spices.
@@ -28,11 +67,3 @@ https://www.veganistur.is/blogg/2022/4/6/vegan-saetkartoflusupa-med-raudu-karri-
 4. Blend the soup until smooth and thick (the author always blends this one).
 5. Finish with peanut butter and lime juice.
 6. Top with fresh coriander and roasted peanuts.
-
-## Tips & Notes
-- **Serves ~4.** 30 min total.
-- **Author's preference:** This soup is blended — she finds sweet potato soup is one of the few soups that works best pureed.
-- **Consistency:** Deliberately thick and filling, not thin.
-- **Serving suggestion:** Serve with homemade flatbread (pönnubrauð)
-- **Toppings:** Fresh coriander and roasted peanuts. Vegan yogurt also works.
-- ⚠️ **Incomplete source:** This is a narrative-style blog post without a structured recipe card. Quantities are approximate.

@@ -1,53 +1,173 @@
 ---
-type: concept
-title: Recipe Vegan Baked Ziti
+type: recipe
+title: Vegan Baked Ziti
+source: 'https://lovingitvegan.com/vegan-baked-ziti/'
+ingredients:
+  - name: textured vegetable protein
+    unit: g
+    category: protein
+    quantity: 92
+    canonical: textured vegetable protein
+  - name: 'vegan beef stock stock, boiling hot'
+    unit: ml
+    category: oil_fat
+    quantity: 240
+    canonical: 'vegan beef stock stock, boiling hot'
+  - name: olive oil
+    unit: ml
+    category: oil_fat
+    quantity: 30
+    canonical: olive oil
+  - name: onion
+    unit: None
+    category: produce
+    quantity: None
+    canonical: onion
+  - name: garlic
+    unit: clove
+    category: produce
+    quantity: 2
+    canonical: garlic
+  - name: oregano
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: oregano
+  - name: thyme
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: thyme
+  - name: onion powder
+    unit: tsp
+    category: produce
+    quantity: 1
+    canonical: onion powder
+  - name: garlic powder
+    unit: tsp
+    category: produce
+    quantity: 1
+    canonical: garlic powder
+  - name: cumin
+    unit: tsp
+    category: pantry
+    quantity: ½
+    canonical: cumin
+  - name: bell pepper
+    unit: tsp
+    category: produce
+    quantity: ½
+    canonical: bell pepper
+  - name: cayenne
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: cayenne
+  - name: liquid smoke
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: liquid smoke
+  - name: soy sauce
+    unit: tbsp
+    category: pantry
+    quantity: 2
+    canonical: soy sauce
+  - name: tomato paste
+    unit: g
+    category: produce
+    quantity: 130
+    canonical: tomato paste
+  - name: tomatoes
+    unit: g
+    category: produce
+    quantity: 800
+    canonical: tomatoes
+  - name: tomatoes
+    unit: g
+    category: produce
+    quantity: 400
+    canonical: tomatoes
+  - name: sugar
+    unit: tbsp
+    category: pantry
+    quantity: 1
+    canonical: sugar
+  - name: salt
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: salt
+  - name: ground black pepper
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: ground black pepper
+  - name: olive oil
+    unit: ml
+    category: oil_fat
+    quantity: 120
+    canonical: olive oil
+  - name: all-purpose flour
+    unit: g
+    category: pantry
+    quantity: 63
+    canonical: all-purpose flour
+  - name: plant milk
+    unit: ml
+    category: dairy_alt
+    quantity: 1440
+    canonical: plant milk
+  - name: mustard
+    unit: tbsp
+    category: pantry
+    quantity: 2
+    canonical: mustard
+  - name: nutritional yeast
+    unit: g
+    category: dairy_alt
+    quantity: 45
+    canonical: nutritional yeast
+  - name: salt
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: salt
+  - name: ground black pepper
+    unit: tsp
+    category: pantry
+    quantity: ½
+    canonical: ground black pepper
+  - name: onion powder
+    unit: tsp
+    category: produce
+    quantity: 2
+    canonical: onion powder
+  - name: garlic powder
+    unit: tsp
+    category: produce
+    quantity: 2
+    canonical: garlic powder
+  - name: 'ziti noodles, dry weight'
+    unit: g
+    category: grain
+    quantity: 450
+    canonical: 'ziti noodles, dry weight'
+  - name: chopped parsley
+    unit: None
+    category: other
+    quantity: None
+    canonical: chopped parsley
+  - name: ground black pepper
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: ground black pepper
+tags:
+  - Baked
 ---
 
 # Vegan Baked Ziti
-
-## Source
-https://lovingitvegan.com/vegan-baked-ziti/
-
-## Ingredients
-### Vegan Ground 'Beef'
-- 92g textured vegetable protein (TVP) (~1 cup)
-- 240ml vegan beef stock or vegetable stock (1 cup), boiling hot
-- 30ml olive oil (2 Tbsp)
-- 1 medium onion, chopped
-- 2 cloves garlic, crushed
-- 1 tsp oregano
-- 1 tsp thyme
-- 1 tsp onion powder
-- 1 tsp garlic powder
-- ½ tsp cumin
-- ½ tsp smoked paprika
-- ¼ tsp cayenne pepper
-- ¼ tsp liquid smoke
-- 2 Tbsp soy sauce
-- 130g tomato paste (~½ cup)
-- 800g crushed tomatoes (28 oz) — or marinara sauce
-- 400g chopped tomatoes (14 oz)
-- 1 Tbsp light brown sugar
-- ¼ tsp salt
-- ¼ tsp ground black pepper
-
-### Vegan Cheese Sauce
-- 120ml extra virgin olive oil (½ cup)
-- 63g all-purpose flour (½ cup)
-- 1440ml soy milk or other creamy non-dairy milk (6 cups)
-- 2 Tbsp Dijon mustard
-- 45g nutritional yeast (¾ cup)
-- 1 tsp salt
-- ½ tsp ground black pepper
-- 2 tsp onion powder
-- 2 tsp garlic powder
-
-### Pasta
-- 450g ziti noodles or penne, dry weight (16 oz)
-
-### Serving
-- Fresh chopped parsley
-- Ground black pepper
 
 ## Instructions
 ### Vegan Ground 'Beef'
@@ -74,17 +194,3 @@ https://lovingitvegan.com/vegan-baked-ziti/
 15. Pour remaining cheese sauce evenly over the top.
 16. Bake uncovered 25 minutes until lightly browned on top.
 17. Top with fresh parsley and black pepper. Serve.
-
-## Tips & Notes
-- **Serves 8–10.** Makes a lot. Perfect for families or meal prep.
-- **Make ahead:** Cook sauce, pasta, and cheese sauce. Assemble in dish, cool, cover, refrigerate up to 48 hours. Bake with +5 minutes extra since starting cold.
-- **Keeps 5 days fridge.** **Freezer-friendly 3 months** — baked or unbaked. Thaw overnight, bake as usual (+5 min if cold).
-- **Pasta:** Ziti is traditional (smooth tubes). Penne or large ridged macaroni also work.
-- **TVP = textured vegetable protein.** Widely available, high protein, cheap.
-- **Nutritional yeast can be omitted** from cheese sauce if needed — still works.
-- **Dijon mustard = cheesy depth.** Sub yellow prepared mustard.
-- **Gluten-free:** Use GF all-purpose flour for cheese sauce + GF pasta.
-- **Bake uncovered** — this browns the cheese sauce on top.
-
-## Tags
-recipe, vegan, pasta, bake, ziti, main, italian, party, make-ahead

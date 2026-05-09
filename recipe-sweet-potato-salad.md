@@ -1,37 +1,98 @@
 ---
-type: concept
-title: Recipe Sweet Potato Salad
+type: recipe
+title: Vegan Sweet Potato Salad
+source: 'https://lovingitvegan.com/vegan-sweet-potato-salad/'
+ingredients:
+  - name: sweet potatoes into round
+    unit: kg
+    category: grain
+    quantity: 1
+    canonical: sweet potatoes into round
+  - name: olive oil
+    unit: ml
+    category: oil_fat
+    quantity: 15
+    canonical: olive oil
+  - name: sea salt
+    unit: tsp
+    category: pantry
+    quantity: ½
+    canonical: sea salt
+  - name: black pepper
+    unit: tsp
+    category: pantry
+    quantity: ½
+    canonical: black pepper
+  - name: onion powder
+    unit: tsp
+    category: produce
+    quantity: ½
+    canonical: onion powder
+  - name: garlic powder
+    unit: tsp
+    category: produce
+    quantity: ½
+    canonical: garlic powder
+  - name: bell pepper
+    unit: tsp
+    category: produce
+    quantity: ½
+    canonical: bell pepper
+  - name: cayenne
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: cayenne
+  - name: black bean
+    unit: can
+    category: protein
+    quantity: 1
+    canonical: black bean
+  - name: green olives
+    unit: None
+    category: canned_jarred
+    quantity: 12
+    canonical: green olives
+  - name: cilantro
+    unit: g
+    category: produce
+    quantity: 30
+    canonical: cilantro
+  - name: tomatoes
+    unit: None
+    category: produce
+    quantity: 10
+    canonical: tomatoes
+  - name: salt
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: salt
+  - name: pepper
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: pepper
+  - name: mixed lettuce / mixed salad green
+    unit: g
+    category: produce
+    quantity: 300
+    canonical: mixed lettuce / mixed salad green
+  - name: avocado
+    unit: None
+    category: produce
+    quantity: 1
+    canonical: avocado
+  - name: tahini
+    unit: None
+    category: nut_seed
+    quantity: None
+    canonical: tahini
+tags:
+  - Salad
 ---
 
 # Vegan Sweet Potato Salad
-
-## Source
-https://lovingitvegan.com/vegan-sweet-potato-salad/
-
-## Ingredients
-### Roasted Sweet Potatoes
-- 1kg sweet potatoes (~5 medium), peeled and sliced into rounds
-- 15ml olive oil (1 Tbsp)
-- ½ tsp sea salt
-- ½ tsp black pepper
-- ½ tsp onion powder
-- ½ tsp garlic powder
-- ½ tsp smoked paprika
-- ¼ tsp cayenne pepper
-
-### Black Bean & Cilantro Mix
-- 1 can (425g) black beans, drained (or 1½ cups cooked)
-- 12 green olives, pitted and sliced
-- 30g fresh cilantro, chopped (~½ cup)
-- 10 sun-dried tomatoes, sliced
-- Sprinkle salt and pepper
-
-### Salad Base
-- 300g mixed lettuce / mixed salad greens (~8 cups)
-- 1 medium avocado, sliced
-
-### Dressing
-- [[recipe-tahini-salad-dressing|Tahini Salad Dressing]]
 
 ## Instructions
 1. Preheat oven to 200°C.
@@ -41,13 +102,3 @@ https://lovingitvegan.com/vegan-sweet-potato-salad/
 5. Wash mixed greens. Slice avocado.
 6. **Assemble:** Greens on bottom → black bean mix → roasted sweet potato rounds → avocado slices → drizzle tahini dressing.
 7. Alternatively, combine in large bowl and serve family-style (be gentle, sweet potato is fragile).
-
-## Tips & Notes
-- **Serves 4–6** depending on portion size.
-- **Best served fresh** — leftovers keep 2 days fridge but sweet potato softens.
-- **Very filling** — sweet potato + black beans = substantial meal.
-- **Adjust spice:** Reduce or omit cayenne for milder.
-- **Nutrition excludes dressing** (see separate tahini dressing page).
-
-## Tags
-recipe, vegan, salad, sweet-potato, main

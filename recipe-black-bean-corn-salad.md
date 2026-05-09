@@ -1,49 +1,101 @@
 ---
-type: concept
-title: Recipe Black Bean Corn Salad
+type: recipe
+title: Avocado Corn Black Bean Salad
+source: 'https://lovingitvegan.com/black-bean-and-corn-salad/'
+ingredients:
+  - name: lime
+    unit: ml
+    category: produce
+    quantity: 30
+    canonical: lime
+  - name: olive oil
+    unit: ml
+    category: oil_fat
+    quantity: 30
+    canonical: olive oil
+  - name: vinegar
+    unit: ml
+    category: pantry
+    quantity: 15
+    canonical: vinegar
+  - name: garlic
+    unit: clove
+    category: produce
+    quantity: 1
+    canonical: garlic
+  - name: maple syrup
+    unit: ml
+    category: pantry
+    quantity: 15
+    canonical: maple syrup
+  - name: salt
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: salt
+  - name: black pepper
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: black pepper
+  - name: cayenne
+    unit: tsp
+    category: pantry
+    quantity: ⅛
+    canonical: cayenne
+  - name: onion powder
+    unit: tsp
+    category: produce
+    quantity: ¼
+    canonical: onion powder
+  - name: black bean
+    unit: can
+    category: protein
+    quantity: 1
+    canonical: black bean
+  - name: kernel corn
+    unit: can
+    category: grain
+    quantity: 1
+    canonical: kernel corn
+  - name: red bell pepper
+    unit: None
+    category: produce
+    quantity: 1
+    canonical: red bell pepper
+  - name: spring onion
+    unit: g
+    category: produce
+    quantity: 55
+    canonical: spring onion
+  - name: cilantro
+    unit: g
+    category: produce
+    quantity: 30
+    canonical: cilantro
+  - name: tomatoes
+    unit: g
+    category: produce
+    quantity: ~150
+    canonical: tomatoes
+  - name: celery
+    unit: g
+    category: produce
+    quantity: ~120
+    canonical: celery
+  - name: 'avocados, and'
+    unit: None
+    category: produce
+    quantity: 2
+    canonical: 'avocados, and'
+tags:
+  - Salad
 ---
 
 # Avocado Corn Black Bean Salad
-
-## Source
-https://lovingitvegan.com/black-bean-and-corn-salad/
-
-## Ingredients
-### Dressing
-- 30ml fresh lime juice (2 Tbsp)
-- 30ml extra virgin olive oil (2 Tbsp)
-- 15ml distilled white vinegar (1 Tbsp)
-- 1 clove garlic, crushed
-- 15ml maple syrup (1 Tbsp)
-- ¼ tsp salt
-- ¼ tsp black pepper
-- ⅛ tsp cayenne pepper
-- ¼ tsp onion powder
-
-### Salad
-- 1 can (425g) black beans, drained and rinsed (~1½ cups)
-- 1 can (425g) whole kernel corn, drained (~1½ cups)
-- 1 medium red bell pepper, seeded and chopped
-- 55g spring onions, chopped (~½ cup)
-- 30g fresh cilantro, chopped (~1 cup)
-- ~150g cherry tomatoes, chopped (~1 cup)
-- ~120g celery, chopped (~1 cup)
-- 2 medium avocados, peeled, pitted, and chopped
 
 ## Instructions
 1. **Dressing:** Add lime juice, olive oil, vinegar, garlic, maple syrup, salt, pepper, cayenne, and onion powder to a measuring jug. Whisk well.
 2. Add black beans, corn, red bell pepper, spring onions, cilantro, cherry tomatoes, celery, and avocado to a large mixing bowl.
 3. Pour dressing over. Gently toss until well mixed.
 4. Serve topped with black pepper, lime wedges, and fresh cilantro.
-
-## Tips & Notes
-- **Serves ~8 as a side, ~4 as a main.**
-- **Make-ahead:** Keep avocado separate, add just before serving. Without avocado: 3–4 days fridge.
-- **With avocado:** 1–2 days fridge.
-- **Not freezer-friendly.**
-- **Corn options:** Canned, frozen (thawed), or fresh off the cob all work.
-- **Serve with:** Hummus in a tortilla wrap, or on top of a baked potato.
-- **Spring onions = green onions = scallions = salad onions.**
-
-## Tags
-recipe, vegan, salad, mexican, main, side, quick

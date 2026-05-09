@@ -1,31 +1,98 @@
 ---
-type: concept
+type: recipe
 title: The Best Vegan Chili
+source: 'https://lovingitvegan.com/vegan-chili/'
+ingredients:
+  - name: olive oil
+    unit: ml
+    category: oil_fat
+    quantity: 30
+    canonical: olive oil
+  - name: onion
+    unit: None
+    category: produce
+    quantity: None
+    canonical: onion
+  - name: celery stalk
+    unit: None
+    category: produce
+    quantity: 2
+    canonical: celery stalk
+  - name: carrot
+    unit: None
+    category: produce
+    quantity: 2
+    canonical: carrot
+  - name: garlic
+    unit: clove
+    category: produce
+    quantity: 2
+    canonical: garlic
+  - name: chili powder
+    unit: ml
+    category: produce
+    quantity: 30
+    canonical: chili powder
+  - name: cumin
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: cumin
+  - name: oregano
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: oregano
+  - name: cayenne
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: cayenne
+  - name: bell pepper
+    unit: tsp
+    category: produce
+    quantity: 1
+    canonical: bell pepper
+  - name: tomatoes
+    unit: g
+    category: produce
+    quantity: 800
+    canonical: tomatoes
+  - name: vegetable broth
+    unit: ml
+    category: pantry
+    quantity: 240
+    canonical: vegetable broth
+  - name: tomato paste
+    unit: g
+    category: produce
+    quantity: 130
+    canonical: tomato paste
+  - name: red bean
+    unit: None
+    category: protein
+    quantity: 1
+    canonical: red bean
+  - name: black beans
+    unit: can
+    category: protein
+    quantity: 1
+    canonical: black beans
+  - name: sugar
+    unit: ml
+    category: pantry
+    quantity: 30
+    canonical: sugar
+  - name: sea salt
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: sea salt
+tags:
+  - Stew
 ---
 
 # The Best Vegan Chili
-
-## Source
-https://lovingitvegan.com/vegan-chili/
-
-## Ingredients
-- 30ml olive oil (2 Tbsp)
-- 1 medium onion, chopped
-- 2 celery stalks, sliced
-- 2 carrots, sliced
-- 2 cloves garlic, crushed
-- 30ml chili powder (2 Tbsp)
-- 1 tsp cumin
-- 1 tsp oregano
-- ¼ tsp cayenne pepper
-- 1 tsp smoked paprika
-- 800g canned chopped tomatoes (28 oz)
-- 240ml vegetable stock (1 cup)
-- 130g tomato paste (~½ cup)
-- 1 × 15-ounce can kidney beans, drained
-- 1 × 15-ounce can black beans, drained
-- 30ml light brown sugar or coconut sugar (2 Tbsp)
-- Sea salt to taste
 
 ## Instructions
 1. Heat olive oil in large pot, sauté onion 5 min until softened.
@@ -34,9 +101,3 @@ https://lovingitvegan.com/vegan-chili/
 4. Add chopped tomatoes, stock, tomato paste, kidney and black beans. Stir, bring to simmer.
 5. Reduce heat, simmer uncovered 30 min until vegetables cooked.
 6. Stir in brown sugar, taste and season with salt.
-
-## Tips & Notes
-- **Serves ~6–8.** Great with cashew cream or vegan sour cream, cilantro, and avocado.
-- **Sides:** Vegan cornbread, cornbread muffins, or vegan biscuits.
-- **Fridge:** 4–5 days covered. **Freezer:** 3 months.
-- Nutrition per serve (excluding toppings): 249 kcal, 42g carbs, 11g protein, 6g fat.

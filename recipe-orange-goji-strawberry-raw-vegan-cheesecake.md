@@ -1,34 +1,79 @@
 ---
-type: note
+type: recipe
 title: 'Orange, Goji & Strawberry Raw Vegan Cheesecake'
+source: >-
+  https://www.cocooncooks.com/en/recipes/orange-goji-and-strawberry-raw-vegan-cheesecake
+ingredients:
+  - name: almond
+    unit: cup
+    category: nut_seed
+    quantity: 1½
+    canonical: almond
+  - name: dates
+    unit: cup
+    category: produce
+    quantity: ½
+    canonical: dates
+  - name: 'coconut oil, melted'
+    unit: tbsp
+    category: produce
+    quantity: 3
+    canonical: 'coconut oil, melted'
+  - name: of sea salt
+    unit: pinch
+    category: pantry
+    quantity: None
+    canonical: of sea salt
+  - name: cashew
+    unit: cup
+    category: nut_seed
+    quantity: 1½
+    canonical: cashew
+  - name: coconut milk
+    unit: cup
+    category: produce
+    quantity: ½
+    canonical: coconut milk
+  - name: orange juice
+    unit: cup
+    category: produce
+    quantity: ⅓
+    canonical: orange juice
+  - name: maple syrup
+    unit: tbsp
+    category: pantry
+    quantity: 2
+    canonical: maple syrup
+  - name: coconut oil
+    unit: tbsp
+    category: produce
+    quantity: 2
+    canonical: coconut oil
+  - name: vanilla
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: vanilla
+  - name: zest of 1 orange
+    unit: None
+    category: produce
+    quantity: None
+    canonical: zest of 1 orange
+  - name: 'goji berries, rehydrated'
+    unit: cup
+    category: other
+    quantity: ½
+    canonical: 'goji berries, rehydrated'
+  - name: strawberries
+    unit: cup
+    category: produce
+    quantity: ½
+    canonical: strawberries
+tags:
+  - Dessert
 ---
 
 # Orange, Goji & Strawberry Raw Vegan Cheesecake
-
-## Source
-https://www.cocooncooks.com/en/recipes/orange-goji-and-strawberry-raw-vegan-cheesecake
-
-## Overview
-A bright, cheerful raw vegan cheesecake with orange, goji berries, and strawberries. No baking required. Created by Cocoon Cooks for their friend Isabel.
-
-## Ingredients
-
-### Base
-- 1½ cups (150g) raw almonds
-- ½ cup (50g) dates, pitted
-- 3 tbsp coconut oil, melted
-- Pinch of sea salt
-
-### Filling
-- 1½ cups (150g) raw cashews, soaked
-- ½ cup (120ml) coconut milk
-- ⅓ cup (80ml) fresh orange juice
-- 2 tbsp maple syrup
-- 2 tbsp coconut oil
-- 1 tsp vanilla extract
-- Zest of 1 orange
-- ½ cup (60g) goji berries, rehydrated
-- ½ cup (75g) fresh strawberries, chopped
 
 ## Instructions
 
@@ -41,14 +86,3 @@ A bright, cheerful raw vegan cheesecake with orange, goji berries, and strawberr
 7. **Pour:** Spread filling evenly over base
 8. **Chill:** Refrigerate at least 6 hours or overnight
 9. **Serve:** Remove from pan, slice with hot wet knife for clean cuts
-
-## Notes
-- Raw, no baking required
-- Best served chilled or frozen
-- Keeps 3-5 days refrigerated, longer if frozen
-- Can substitute goji with other dried berries
-- Bright, not overly sweet flavor profile
-
-## See Also
-- [[recipe-vegan-curry|Easy Vegan Curry]]
-- [[recipe-vegan-cheese-sauce|Vegan Cheese Sauce]]

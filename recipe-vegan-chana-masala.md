@@ -1,30 +1,93 @@
 ---
-type: concept
+type: recipe
 title: Vegan Chana Masala
+source: 'https://lovingitvegan.com/vegan-chana-masala/'
+ingredients:
+  - name: olive oil
+    unit: ml
+    category: oil_fat
+    quantity: 30
+    canonical: olive oil
+  - name: onion
+    unit: None
+    category: produce
+    quantity: None
+    canonical: onion
+  - name: garlic
+    unit: clove
+    category: produce
+    quantity: 4
+    canonical: garlic
+  - name: ginger
+    unit: tbsp
+    category: produce
+    quantity: 1
+    canonical: ginger
+  - name: chili
+    unit: None
+    category: produce
+    quantity: None
+    canonical: chili
+  - name: cilantro
+    unit: cup
+    category: produce
+    quantity: 1
+    canonical: cilantro
+  - name: × 15-ounce cans chickpea
+    unit: None
+    category: protein
+    quantity: 4
+    canonical: × 15-ounce cans chickpea
+  - name: garam masala
+    unit: tbsp
+    category: pantry
+    quantity: 1
+    canonical: garam masala
+  - name: turmeric
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: turmeric
+  - name: cumin
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: cumin
+  - name: ground coriander
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: ground coriander
+  - name: cayenne
+    unit: tsp
+    category: pantry
+    quantity: ½
+    canonical: cayenne
+  - name: tomatoes
+    unit: g
+    category: produce
+    quantity: 800
+    canonical: tomatoes
+  - name: coconut cream
+    unit: ml
+    category: produce
+    quantity: 240
+    canonical: coconut cream
+  - name: sugar
+    unit: tbsp
+    category: pantry
+    quantity: 1
+    canonical: sugar
+  - name: sea salt
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: sea salt
+tags:
+  - Asian
 ---
 
 # Vegan Chana Masala
-
-## Source
-https://lovingitvegan.com/vegan-chana-masala/
-
-## Ingredients
-- 30ml olive oil (2 Tbsp)
-- 1 medium onion, chopped
-- 4 cloves garlic, crushed
-- 1 Tbsp fresh ginger, minced
-- 1 green chili, sliced
-- 1 cup fresh cilantro
-- 4 × 15-ounce cans chickpeas, drained (~6 cups cooked chickpeas)
-- 1 Tbsp garam masala
-- 1 tsp turmeric
-- 1 tsp cumin
-- 1 tsp ground coriander
-- ½ tsp cayenne pepper
-- 800g crushed tomatoes (28 oz)
-- 240ml canned unsweetened coconut cream (1 cup) — or full-fat coconut milk
-- 1 Tbsp coconut sugar or light brown sugar
-- Sea salt to taste
 
 ## Instructions
 1. Process onion, garlic, ginger, green chili, and cilantro into a paste in food processor.
@@ -33,11 +96,3 @@ https://lovingitvegan.com/vegan-chana-masala/
 4. Add crushed tomatoes and coconut cream. Bring to simmer, then reduce heat and simmer 10 min, stirring occasionally.
 5. Add coconut sugar and salt.
 6. Serve over basmati rice with fresh cilantro and lemon wedges.
-
-## Tips & Notes
-- **Serves 6.** Very quick — under 30 min.
-- **Chickpeas:** 4 cans = ~6 cups drained. Or 6 cups cooked from dry.
-- **Coconut cream:** Canned, unsweetened. Full-fat coconut milk also works.
-- **Coconut sugar:** For flavor balance — doesn't make it sweet. Omit or use brown sugar.
-- **Fridge:** 4–5 days. **Freezer:** 3 months.
-- Nutrition per serve (excl. rice): 513 kcal, 63g carbs, 19g protein, 24g fat.

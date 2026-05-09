@@ -1,118 +1,102 @@
 ---
 type: recipe
 title: Tofu Scramble
+source: 'https://www.noracooks.com/tofu-scramble/'
+ingredients:
+  - name: tofu
+    unit: block
+    category: protein
+    quantity: 1
+    canonical: tofu
+  - name: olive oil
+    unit: tbsp
+    category: oil_fat
+    quantity: 1
+    canonical: olive oil
+  - name: onion
+    unit: None
+    category: produce
+    quantity: 1
+    canonical: onion
+  - name: garlic
+    unit: clove
+    category: produce
+    quantity: 2
+    canonical: garlic
+  - name: turmeric
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: turmeric
+  - name: cumin
+    unit: tsp
+    category: pantry
+    quantity: ½
+    canonical: cumin
+  - name: black salt
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: black salt
+  - name: nutritional yeast
+    unit: tbsp
+    category: dairy_alt
+    quantity: 2
+    canonical: nutritional yeast
+  - name: soy sauce
+    unit: tbsp
+    category: pantry
+    quantity: 2
+    canonical: soy sauce
+  - name: plant-based milk
+    unit: tbsp
+    category: dairy_alt
+    quantity: 2
+    canonical: plant-based milk
+  - name: black pepper
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: black pepper
+  - name: parsley
+    unit: tbsp
+    category: produce
+    quantity: 2
+    canonical: parsley
+  - name: spinach
+    unit: None
+    category: produce
+    quantity: None
+    canonical: spinach
+  - name: tomato
+    unit: None
+    category: produce
+    quantity: None
+    canonical: tomato
+  - name: mushroom
+    unit: None
+    category: produce
+    quantity: None
+    canonical: mushroom
+  - name: bell pepper
+    unit: None
+    category: produce
+    quantity: None
+    canonical: bell pepper
+  - name: vegan cheese
+    unit: None
+    category: dairy_alt
+    quantity: None
+    canonical: vegan cheese
+  - name: hot sauce
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: hot sauce
 tags:
   - Breakfast
-source: https://www.noracooks.com/tofu-scramble/
-ingredients:
-- name: tofu
-  quantity: 1
-  unit: block
-  canonical: tofu
-  description: extra firm
-  note: crumbled
-- name: olive oil
-  quantity: 1
-  unit: tbsp
-  canonical: olive oil
-  optional: false
-- name: onion
-  quantity: 1
-  unit: None
-  canonical: onion
-  description: diced
-- name: garlic
-  quantity: 2
-  unit: clove
-  canonical: garlic
-  description: minced
-- name: turmeric
-  quantity: 1
-  unit: tsp
-  canonical: turmeric
-  note: for color
-  optional: false
-- name: cumin
-  quantity: ½
-  unit: tsp
-  canonical: cumin
-  optional: false
-- name: black salt
-  quantity: ¼
-  unit: tsp
-  canonical: black salt
-  note: kala namak
-  optional: false
-- name: nutritional yeast
-  quantity: 2
-  unit: tbsp
-  canonical: nutritional yeast
-  note: adds cheesy flavor
-  optional: false
-- name: soy sauce
-  quantity: 2
-  unit: tbsp
-  canonical: soy sauce
-  note: or tamari
-  optional: false
-- name: plant-based milk
-  quantity: 2
-  unit: tbsp
-  canonical: plant-based milk
-  note: unsweetened
-  optional: true
-- name: black pepper
-  quantity: None
-  unit: None
-  canonical: black pepper
-  optional: false
-- name: parsley
-  quantity: 2
-  unit: tbsp
-  canonical: parsley
-  description: chopped
-  note: or chives
-  optional: true
-- name: spinach
-  quantity: None
-  unit: None
-  canonical: spinach
-  description: chopped
-  note: optional add-in
-  optional: true
-- name: tomato
-  quantity: None
-  unit: None
-  canonical: tomato
-  description: diced
-  note: optional add-in
-  optional: true
-- name: mushroom
-  quantity: None
-  unit: None
-  canonical: mushroom
-  note: optional add-in
-  optional: true
-- name: bell pepper
-  quantity: None
-  unit: None
-  canonical: bell pepper
-  description: diced
-  note: optional add-in
-  optional: true
-- name: vegan cheese
-  quantity: None
-  unit: None
-  canonical: vegan cheese
-  note: optional topping
-  optional: true
-- name: hot sauce
-  quantity: None
-  unit: None
-  canonical: hot sauce
-  note: or sriracha
-  optional: true
 ---
+
 # Tofu Scramble
 
 ## Instructions

@@ -1,38 +1,98 @@
 ---
-type: concept
-title: Recipe Vegan Carbonara
+type: recipe
+title: Vegan Carbonara
+source: 'https://lovingitvegan.com/vegan-carbonara/'
+ingredients:
+  - name: cashew
+    unit: g
+    category: nut_seed
+    quantity: 100
+    canonical: cashew
+  - name: nutritional yeast
+    unit: g
+    category: dairy_alt
+    quantity: 15
+    canonical: nutritional yeast
+  - name: turmeric
+    unit: tsp
+    category: pantry
+    quantity: ½
+    canonical: turmeric
+  - name: mustard
+    unit: tbsp
+    category: pantry
+    quantity: 1
+    canonical: mustard
+  - name: garlic powder
+    unit: tsp
+    category: produce
+    quantity: ½
+    canonical: garlic powder
+  - name: onion powder
+    unit: tsp
+    category: produce
+    quantity: ½
+    canonical: onion powder
+  - name: black salt
+    unit: tsp
+    category: pantry
+    quantity: ½
+    canonical: black salt
+  - name: plant milk
+    unit: ml
+    category: dairy_alt
+    quantity: 240
+    canonical: plant milk
+  - name: pasta
+    unit: g
+    category: grain
+    quantity: 226
+    canonical: pasta
+  - name: plant butter
+    unit: g
+    category: oil_fat
+    quantity: 15
+    canonical: plant butter
+  - name: mushroom
+    unit: g
+    category: produce
+    quantity: 240
+    canonical: mushroom
+  - name: garlic
+    unit: tsp
+    category: produce
+    quantity: 2
+    canonical: garlic
+  - name: bell pepper
+    unit: tsp
+    category: produce
+    quantity: ½
+    canonical: bell pepper
+  - name: sea salt
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: sea salt
+  - name: black pepper
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: black pepper
+  - name: chopped parsley
+    unit: None
+    category: other
+    quantity: None
+    canonical: chopped parsley
+  - name: black pepper
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: black pepper
+tags:
+  - Pasta
 ---
 
 # Vegan Carbonara
-
-## Source
-https://lovingitvegan.com/vegan-carbonara/
-
-## Ingredients
-### 'Egg' Sauce
-- 100g raw cashews (⅔ cup)
-- 15g nutritional yeast (¼ cup)
-- ½ tsp turmeric (for color only)
-- 1 Tbsp Dijon mustard
-- ½ tsp garlic powder
-- ½ tsp onion powder
-- ½ tsp black salt (kala namak) — highly recommended for eggy flavor
-- 240ml soy milk or other non-dairy milk (1 cup)
-
-### Pasta
-- 226g spaghetti, dry weight (8 oz)
-
-### Mushrooms
-- 15g vegan butter (1 Tbsp)
-- 240g mushrooms, sliced (~2½ cups) — cremini or large flat brown
-- 2 tsp crushed garlic
-- ½ tsp smoked paprika
-- ¼ tsp sea salt
-- ¼ tsp black pepper
-
-### Serving
-- Fresh chopped parsley
-- Extra black pepper
 
 ## Instructions
 1. **Make egg sauce:** Add all sauce ingredients to blender. Blend until smooth. Set aside.
@@ -41,16 +101,3 @@ https://lovingitvegan.com/vegan-carbonara/
 4. **Combine:** Add cooked spaghetti to pan with mushrooms. Toss together.
 5. **Add sauce:** Pour blended sauce over spaghetti and mushrooms. Add salt and pepper. Toss until everything is coated and heated through.
 6. **Serve:** Top with fresh parsley and a sprinkle of black pepper.
-
-## Tips & Notes
-- **Serves 4.**
-- **Under 30 minutes.** Truly weeknight-fast.
-- **Black salt (kala namak) is key** — creates genuine egg flavor. Sub regular salt if you can't find it, but it's highly recommended.
-- **Turmeric is only for color** — omit if you prefer.
-- **Any non-dairy milk works** — soy, oat, almond, etc.
-- **Mushrooms replace bacon/pancetta** — cremini or large flat brown both work. Button mushrooms also fine.
-- **Gluten-free:** Use GF spaghetti + GF soy sauce if needed.
-- **Keeps a few days fridge.** Reheat in microwave.
-
-## Tags
-recipe, vegan, pasta, carbonara, quick, main, italian

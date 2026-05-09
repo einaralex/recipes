@@ -1,44 +1,128 @@
 ---
-type: concept
-title: Recipe Tofu Salad
+type: recipe
+title: Marinated Tofu Salad
+source: 'https://lovingitvegan.com/tofu-salad/'
+ingredients:
+  - name: tofu
+    unit: g
+    category: protein
+    quantity: 450
+    canonical: tofu
+  - name: soy sauce
+    unit: ml
+    category: pantry
+    quantity: 30
+    canonical: soy sauce
+  - name: garlic powder
+    unit: tsp
+    category: produce
+    quantity: 1
+    canonical: garlic powder
+  - name: onion powder
+    unit: tsp
+    category: produce
+    quantity: 1
+    canonical: onion powder
+  - name: ginger powder
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: ginger powder
+  - name: maple syrup
+    unit: ml
+    category: pantry
+    quantity: 15
+    canonical: maple syrup
+  - name: rice wine vinegar
+    unit: ml
+    category: grain
+    quantity: 15
+    canonical: rice wine vinegar
+  - name: sesame oil + more for frying
+    unit: ml
+    category: oil_fat
+    quantity: 15
+    canonical: sesame oil + more for frying
+  - name: hoisin sauce
+    unit: ml
+    category: pantry
+    quantity: 15
+    canonical: hoisin sauce
+  - name: cornstarch
+    unit: tsp
+    category: grain
+    quantity: 1
+    canonical: cornstarch
+  - name: chopped romaine lettuce
+    unit: g
+    category: produce
+    quantity: ~180
+    canonical: chopped romaine lettuce
+  - name: tomatoes
+    unit: g
+    category: produce
+    quantity: ~150
+    canonical: tomatoes
+  - name: sliced cucumber
+    unit: g
+    category: produce
+    quantity: ~300
+    canonical: sliced cucumber
+  - name: red bell pepper
+    unit: None
+    category: produce
+    quantity: 1
+    canonical: red bell pepper
+  - name: grated carrot
+    unit: g
+    category: produce
+    quantity: ~120
+    canonical: grated carrot
+  - name: spring onion
+    unit: None
+    category: produce
+    quantity: 1
+    canonical: spring onion
+  - name: pickled ginger
+    unit: ml
+    category: produce
+    quantity: 60
+    canonical: pickled ginger
+  - name: basil
+    unit: g
+    category: produce
+    quantity: 25
+    canonical: basil
+  - name: sesame seed
+    unit: ml
+    category: nut_seed
+    quantity: 10
+    canonical: sesame seed
+  - name: avocado
+    unit: None
+    category: produce
+    quantity: 1
+    canonical: avocado
+  - name: chopped chives
+    unit: None
+    category: produce
+    quantity: None
+    canonical: chopped chives
+  - name: sesame seed
+    unit: None
+    category: nut_seed
+    quantity: None
+    canonical: sesame seed
+  - name: tahini
+    unit: None
+    category: nut_seed
+    quantity: None
+    canonical: tahini
+tags:
+  - Salad
 ---
 
 # Marinated Tofu Salad
-
-## Source
-https://lovingitvegan.com/tofu-salad/
-
-## Ingredients
-### Marinated Tofu
-- 450g extra firm tofu
-- 30ml soy sauce (2 Tbsp)
-- 1 tsp garlic powder
-- 1 tsp onion powder
-- 1 tsp ground ginger
-- 15ml maple syrup (1 Tbsp)
-- 15ml rice vinegar (1 Tbsp)
-- 15ml sesame oil + more for frying (1 Tbsp)
-- 15ml hoisin sauce (1 Tbsp)
-- 1 tsp cornstarch
-
-### Salad
-- ~180g chopped romaine lettuce (~6 cups, about 2 small heads)
-- ~150g cherry tomatoes, sliced (~1 cup)
-- ~300g sliced cucumber (~2 cups)
-- 1 medium red bell pepper, chopped
-- ~120g grated carrot (~1 cup, ~2 medium carrots)
-- 1 spring onion, chopped
-- 60ml pickled ginger (~¼ cup)
-- 25g fresh basil, chopped (~½ cup)
-- 10ml sesame seeds (~2 tsp)
-
-### Serving
-- 1 medium avocado, chopped
-- Chopped chives
-- Sesame seeds
-
-### Dressing
-- [[recipe-tahini-salad-dressing|Tahini Salad Dressing]]
 
 ## Instructions
 1. **Press tofu** 20 minutes (tofu press, or plates with heavy weight).
@@ -49,14 +133,3 @@ https://lovingitvegan.com/tofu-salad/
 6. **Assemble salad:** Add romaine, tomatoes, cucumber, bell pepper, carrot, spring onion, pickled ginger, basil, and sesame seeds to a large bowl. Toss.
 7. Add marinated tofu. Pour tahini dressing over. Toss together.
 8. Serve topped with avocado, chives, and extra sesame seeds.
-
-## Tips & Notes
-- **This is a main-event salad** — high protein from tofu, very filling.
-- **Keeps 1–2 days fridge.** Add avocado per serving to extend freshness.
-- **Prep time includes pressing + marinating.** While tofu presses/marinates, prep salad veggies (~1 hour total but mostly hands-off).
-- **Gluten-free:** Use GF soy sauce and GF hoisin.
-- **Sesame seeds:** Half black/half white looks great but either works.
-- **Spring onions = green onions = scallions = salad onions.**
-
-## Tags
-recipe, vegan, salad, main, tofu, asian

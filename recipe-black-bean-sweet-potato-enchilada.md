@@ -1,52 +1,178 @@
 ---
-type: concept
-title: Recipe Black Bean Sweet Potato Enchilada
+type: recipe
+title: Black Bean & Sweet Potato Enchiladas
+source: 'https://www.veganistur.is/blogg/2018/7/6/8ec66z1lceb322lq9z4ha2uwpc23td'
+ingredients:
+  - name: potatoes
+    unit: g
+    category: grain
+    quantity: 120
+    canonical: potatoes
+  - name: carrot
+    unit: g
+    category: produce
+    quantity: 60
+    canonical: carrot
+  - name: cashew
+    unit: g
+    category: nut_seed
+    quantity: 75
+    canonical: cashew
+  - name: grainy mustard
+    unit: ml
+    category: pantry
+    quantity: 5
+    canonical: grainy mustard
+  - name: jalapeno
+    unit: slice
+    category: produce
+    quantity: 2
+    canonical: jalapeno
+  - name: nutritional yeast
+    unit: g
+    category: dairy_alt
+    quantity: 30-45
+    canonical: nutritional yeast
+  - name: plant milk
+    unit: ml
+    category: dairy_alt
+    quantity: 120-180
+    canonical: plant milk
+  - name: salt
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: salt
+  - name: oil
+    unit: ml
+    category: oil_fat
+    quantity: 45
+    canonical: oil
+  - name: flour
+    unit: ml
+    category: other
+    quantity: 30
+    canonical: flour
+  - name: tomato purée
+    unit: ml
+    category: produce
+    quantity: 75
+    canonical: tomato purée
+  - name: chili powder
+    unit: ml
+    category: produce
+    quantity: 30
+    canonical: chili powder
+  - name: cumin
+    unit: ml
+    category: pantry
+    quantity: 5
+    canonical: cumin
+  - name: onion powder
+    unit: ml
+    category: produce
+    quantity: 5
+    canonical: onion powder
+  - name: garlic powder
+    unit: ml
+    category: produce
+    quantity: 5
+    canonical: garlic powder
+  - name: vegetable broth
+    unit: ml
+    category: pantry
+    quantity: 15
+    canonical: vegetable broth
+  - name: water
+    unit: ml
+    category: pantry
+    quantity: 350
+    canonical: water
+  - name: 'sweet potato, cut into pieces'
+    unit: None
+    category: grain
+    quantity: 1
+    canonical: 'sweet potato, cut into pieces'
+  - name: black bean
+    unit: can
+    category: protein
+    quantity: 2
+    canonical: black bean
+  - name: onion
+    unit: None
+    category: produce
+    quantity: 1
+    canonical: onion
+  - name: bell pepper
+    unit: None
+    category: produce
+    quantity: 1
+    canonical: bell pepper
+  - name: garlic
+    unit: clove
+    category: produce
+    quantity: 3
+    canonical: garlic
+  - name: cilantro
+    unit: ml
+    category: produce
+    quantity: 30
+    canonical: cilantro
+  - name: cumin
+    unit: ml
+    category: pantry
+    quantity: 10
+    canonical: cumin
+  - name: ground coriander
+    unit: ml
+    category: pantry
+    quantity: 10
+    canonical: ground coriander
+  - name: bell pepper
+    unit: ml
+    category: produce
+    quantity: 10
+    canonical: bell pepper
+  - name: chili powder
+    unit: ml
+    category: produce
+    quantity: 5
+    canonical: chili powder
+  - name: salt
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: salt
+  - name: pepper
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: pepper
+  - name: tomatoes
+    unit: g
+    category: produce
+    quantity: 200
+    canonical: tomatoes
+  - name: salsa
+    unit: g
+    category: other
+    quantity: 200
+    canonical: salsa
+  - name: plant cream
+    unit: ml
+    category: dairy_alt
+    quantity: 30
+    canonical: plant cream
+  - name: tortilla
+    unit: None
+    category: grain
+    quantity: None
+    canonical: tortilla
+tags:
+  - Mexican
 ---
 
 # Black Bean & Sweet Potato Enchiladas
-
-## Source
-https://www.veganistur.is/blogg/2018/7/6/8ec66z1lceb322lq9z4ha2uwpc23td
-
-## Ingredients
-
-### Potato-Carrot Cheese Sauce
-- 120g potatoes, peeled and diced
-- 60g carrots, diced
-- 75g cashews
-- 5ml grainy mustard
-- 2 slices pickled jalapeño + splash of brine
-- 30-45g nutritional yeast (3-4 tbsp)
-- 120-180ml oat milk (unsweetened)
-- Salt, to taste
-
-### Enchilada Sauce
-- 45ml oil
-- 30ml flour
-- 75ml tomato purée
-- 30ml chili powder
-- 5ml cumin
-- 5ml onion powder
-- 5ml garlic powder
-- 15ml vegetable stock powder
-- 350ml water
-
-### Enchilada Filling
-- 1 sweet potato, cut into small pieces
-- 2 cans (approx. 480g drained) black beans, drained & rinsed
-- 1 onion, diced
-- 1 bell pepper, diced
-- 3 cloves garlic, minced
-- 30ml fresh coriander, chopped
-- 10ml cumin
-- 10ml ground coriander
-- 10ml paprika
-- 5ml chili powder
-- Salt & pepper, to taste
-- 200g chopped tomatoes (½ standard can)
-- 200g salsa (½ small jar)
-- 30ml vegan cream cheese (Oatly works well)
-- 8 corn tortillas
 
 ## Instructions
 
@@ -69,14 +195,3 @@ https://www.veganistur.is/blogg/2018/7/6/8ec66z1lceb322lq9z4ha2uwpc23td
 6. Spread filling down the center of each tortilla, roll up, and place seam-side down in an ovenproof dish. Repeat for all 8.
 7. Spread remaining enchilada sauce over the top. Pour cheese sauce over everything.
 8. Bake at 190°C for ~20 minutes until bubbling and golden.
-
-## Tips & Notes
-- **Make extra cheese sauce** — great as a dip for leftover tortilla chips.
-- **Corn tortillas** — warm them briefly before rolling so they don't crack.
-- **Serves** about 4 as a main.
-- **Freezes well** — assemble, cover with sauce, freeze before baking. Thaw overnight before baking.
-- **Oatly cream cheese** is recommended but any vegan cream cheese works.
-- **No cashews?** The potato-carrot base means you need fewer cashews than a typical cashew cheese — but the cashews do add the silky texture.
-
-## Tags
-recipe, vegan, main, mexican, party

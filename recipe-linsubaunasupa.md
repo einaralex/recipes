@@ -1,33 +1,98 @@
 ---
-type: concept
+type: recipe
 title: Gómsæt vegan linsubaunasúpa
+source: 'https://www.veganistur.is/blogg/2022/1/17/gomsaet-vegan-linsubaunasupa'
+ingredients:
+  - name: onion
+    unit: None
+    category: produce
+    quantity: None
+    canonical: onion
+  - name: ~ cm leek
+    unit: None
+    category: produce
+    quantity: 10
+    canonical: ~ cm leek
+  - name: garlic
+    unit: clove
+    category: produce
+    quantity: 3
+    canonical: garlic
+  - name: potatoes
+    unit: g
+    category: grain
+    quantity: 250
+    canonical: potatoes
+  - name: lentils
+    unit: g
+    category: protein
+    quantity: 200
+    canonical: lentils
+  - name: carrot
+    unit: g
+    category: produce
+    quantity: 150
+    canonical: carrot
+  - name: turmeric
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: turmeric
+  - name: cumin
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: cumin
+  - name: garam masala
+    unit: tsp
+    category: pantry
+    quantity: 2
+    canonical: garam masala
+  - name: smá chili flakes
+    unit: None
+    category: produce
+    quantity: None
+    canonical: smá chili flakes
+  - name: tomatoes
+    unit: can
+    category: produce
+    quantity: 1
+    canonical: tomatoes
+  - name: water
+    unit: l
+    category: pantry
+    quantity: 1
+    canonical: water
+  - name: vegetable broth
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: vegetable broth
+  - name: vegan cooking cream
+    unit: ml
+    category: dairy_alt
+    quantity: 250
+    canonical: vegan cooking cream
+  - name: kale
+    unit: g
+    category: produce
+    quantity: 100
+    canonical: kale
+  - name: safi úr einni lime
+    unit: None
+    category: produce
+    quantity: None
+    canonical: safi úr einni lime
+  - name: salt og pipar eftir smekk
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: salt og pipar eftir smekk
+tags:
+  - Soup
 ---
 
 # Gómsæt vegan linsubaunasúpa
-(Delicious Vegan Red Lentil Soup)
-
-## Source
-https://www.veganistur.is/blogg/2022/1/17/gomsaet-vegan-linsubaunasupa
-
-## Ingredients
-- 1 meðalstór laukur
-- ~10 cm púrrulaukur (leek)
-- 3–4 hvítlauksgeirar
-- 250 g kartöflur
-- 200 g rauðar linsubaunir (red lentils), rinsed
-- 150 g gulrætur
-- 1 tsk túrmerik
-- 1 tsk cumin
-- 2 tsk garam masala
-- Smá chiliflögur (optional)
-- 1 dós (~400 g) niðursoðnir tómatar
-- 1 líter vatn
-- 2 grænmetisteningar
-- ½–1 tsk púðursykur
-- 250 ml vegan matreiðslurjómi (or 1 × 400 ml dós kókosmjólk)
-- 100 g grænkál eða spínat (kale or spinach)
-- Safi úr einni límónu
-- Salt og pipar eftir smekk
 
 ## Instructions
 1. Hitið olíu í potti.
@@ -37,9 +102,3 @@ https://www.veganistur.is/blogg/2022/1/17/gomsaet-vegan-linsubaunasupa
 5. Bætið grænkálinu út í þegar ~5 mín eru eftir af suðutímanum.
 6. Hellið rjómanum út í, hitið upp að suðu og slökkið undir pottinum.
 7. Hrærið límónusafanum út í. Bætið við salti og pipar eftir smekk.
-
-## Tips & Notes
-- **Serves ~4–6.** Very filling, Indian-inspired.
-- **Flexible veggies:** Author notes you can swap in whatever you have — sweet potatoes, pumpkin, peppers, red onion, cauliflower, broccoli, etc.
-- **Serving suggestion:** Fresh coriander, vegan sour cream, and good bread (e.g., flatbread).
-- **Fridge:** Keeps well. Great for batch cooking.

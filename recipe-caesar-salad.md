@@ -1,28 +1,58 @@
 ---
-type: concept
-title: Recipe Caesar Salad
+type: recipe
+title: Vegan Caesar Salad
+source: 'https://lovingitvegan.com/vegan-caesar-salad/'
+ingredients:
+  - name: bread
+    unit: loaf
+    category: grain
+    quantity: ½
+    canonical: bread
+  - name: olive oil
+    unit: ml
+    category: oil_fat
+    quantity: 60
+    canonical: olive oil
+  - name: salt
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: salt
+  - name: oregano
+    unit: tsp
+    category: pantry
+    quantity: ½
+    canonical: oregano
+  - name: basil
+    unit: tsp
+    category: produce
+    quantity: ½
+    canonical: basil
+  - name: romaine lettuce
+    unit: head
+    category: produce
+    quantity: 1
+    canonical: romaine lettuce
+  - name: parsley
+    unit: g
+    category: produce
+    quantity: 60
+    canonical: parsley
+  - name: vegan cheese
+    unit: g
+    category: dairy_alt
+    quantity: 30
+    canonical: vegan cheese
+  - name: vegan caesar dressing
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: vegan caesar dressing
+tags:
+  - Salad
 ---
 
 # Vegan Caesar Salad
-
-## Source
-https://lovingitvegan.com/vegan-caesar-salad/
-
-## Ingredients
-### Croutons
-- ½ loaf sturdy bread, slightly stale, cut into squares
-- 60ml olive oil (¼ cup) + extra for drizzling
-- ¼ tsp salt
-- ½ tsp dried oregano
-- ½ tsp dried basil
-
-### Salad
-- 1 large head romaine lettuce, finely chopped
-- 60g fresh parsley, finely chopped (~1 cup)
-- 30g vegan parmesan cheese (~¼ cup)
-
-### Dressing
-- [[recipe-vegan-caesar-dressing|Vegan Caesar Dressing]]
 
 ## Instructions
 
@@ -36,13 +66,3 @@ https://lovingitvegan.com/vegan-caesar-salad/
 5. Chop romaine and parsley. Add to salad bowl with vegan parmesan.
 6. Add croutons. Toss together.
 7. Pour vegan caesar dressing over the top. Serve immediately.
-
-## Tips & Notes
-- **Croutons are the star** — make them crispy so they don't sog out in the dressing.
-- **Store-bought croutons work** if you're short on time. Amount is flexible.
-- **Serve immediately after dressing** — once dressed, croutons will soften and salad loses its edge.
-- **Make-ahead:** Prep all components separately. Add croutons + dressing at the last minute.
-- **Nutrition for salad + croutons only** — dressing is separate.
-
-## Tags
-recipe, vegan, salad, main, side

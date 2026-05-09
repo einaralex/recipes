@@ -1,30 +1,68 @@
 ---
-type: concept
-title: Recipe Vegan Pesto Pasta Cherry Tomatoes
+type: recipe
+title: Vegan Pesto Pasta with Pan Roasted Cherry Tomatoes
+source: 'https://lovingitvegan.com/vegan-pesto-pasta-pan-roasted-cherry-tomatoes/'
+ingredients:
+  - name: pine nut
+    unit: g
+    category: nut_seed
+    quantity: 100
+    canonical: pine nut
+  - name: olive oil
+    unit: ml
+    category: oil_fat
+    quantity: 60
+    canonical: olive oil
+  - name: green olives
+    unit: None
+    category: canned_jarred
+    quantity: 10
+    canonical: green olives
+  - name: garlic
+    unit: tsp
+    category: produce
+    quantity: 1
+    canonical: garlic
+  - name: nutritional yeast
+    unit: g
+    category: dairy_alt
+    quantity: 20
+    canonical: nutritional yeast
+  - name: basil
+    unit: g
+    category: produce
+    quantity: 30
+    canonical: basil
+  - name: spinach
+    unit: g
+    category: produce
+    quantity: 30
+    canonical: spinach
+  - name: sea salt
+    unit: tsp
+    category: pantry
+    quantity: ½
+    canonical: sea salt
+  - name: black pepper
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: black pepper
+  - name: pasta
+    unit: g
+    category: grain
+    quantity: 450
+    canonical: pasta
+  - name: tomatoes
+    unit: None
+    category: produce
+    quantity: None
+    canonical: tomatoes
+tags:
+  - Pasta
 ---
 
 # Vegan Pesto Pasta with Pan Roasted Cherry Tomatoes
-
-## Source
-https://lovingitvegan.com/vegan-pesto-pasta-pan-roasted-cherry-tomatoes/
-
-## Ingredients
-### Pesto
-- 100g pine nuts (⅔ cup)
-- 60ml extra virgin olive oil (¼ cup)
-- 10 green olives, pitted
-- 1 tsp crushed garlic
-- 20g nutritional yeast flakes (⅓ cup)
-- 30g fresh basil leaves (~1 packed cup)
-- 30g baby spinach leaves (~1 packed cup)
-- ½ tsp sea salt
-- ¼ tsp black pepper
-
-### Pasta
-- 450g penne pasta, dry weight (16 oz) — or any pasta shape
-
-### Tomatoes
-- 20 cherry tomatoes
 
 ## Instructions
 1. **Cook pasta:** Boil penne per package instructions.
@@ -33,15 +71,3 @@ https://lovingitvegan.com/vegan-pesto-pasta-pan-roasted-cherry-tomatoes/
 4. **Roast tomatoes:** Halve cherry tomatoes lengthwise. Place in the same pan and lightly roast ~5 minutes.
 5. **Assemble:** Pour pesto over cooked, drained pasta. Add roasted cherry tomatoes. Toss together.
 6. **Serve immediately.**
-
-## Tips & Notes
-- **Serves 4–6.** With a side salad, easily stretches to 6.
-- **30 minutes or less.** Very weeknight-friendly.
-- **Pesto keeps a few days** — store separately if making ahead.
-- **Leftovers keep 3–4 days fridge** in covered container. Good cold or room temp.
-- **Green olives add umami depth** — don't skip them.
-- **Gluten-free:** Use GF pasta.
-- **Pairs well with:** Greek salad, chickpea salad, focaccia, or garlic bread.
-
-## Tags
-recipe, vegan, pasta, pesto, quick, main, italian

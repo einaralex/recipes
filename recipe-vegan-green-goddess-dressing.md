@@ -1,41 +1,76 @@
 ---
-type: concept
-title: Recipe Vegan Green Goddess Dressing
+type: recipe
+title: Vegan Green Goddess Dressing
+source: 'https://lovingitvegan.com/vegan-green-goddess-dressing/'
+ingredients:
+  - name: mayonnaise
+    unit: g
+    category: dairy_alt
+    quantity: 240
+    canonical: mayonnaise
+  - name: plant butter
+    unit: ml
+    category: oil_fat
+    quantity: 60
+    canonical: plant butter
+  - name: lime
+    unit: ml
+    category: produce
+    quantity: 30
+    canonical: lime
+  - name: caper
+    unit: tsp
+    category: canned_jarred
+    quantity: 2
+    canonical: caper
+  - name: garlic
+    unit: tsp
+    category: produce
+    quantity: ½
+    canonical: garlic
+  - name: salt
+    unit: tsp
+    category: pantry
+    quantity: ½
+    canonical: salt
+  - name: cilantro
+    unit: g
+    category: produce
+    quantity: 25
+    canonical: cilantro
+  - name: basil
+    unit: g
+    category: produce
+    quantity: 25
+    canonical: basil
+  - name: chives
+    unit: ml
+    category: produce
+    quantity: 15
+    canonical: chives
+  - name: spring onion
+    unit: None
+    category: produce
+    quantity: 2
+    canonical: spring onion
+  - name: vinegar
+    unit: ml
+    category: pantry
+    quantity: 5
+    canonical: vinegar
+  - name: maple syrup
+    unit: ml
+    category: pantry
+    quantity: 5
+    canonical: maple syrup
+tags:
+  - Sauce
 ---
 
 # Vegan Green Goddess Dressing
-
-## Source
-https://lovingitvegan.com/vegan-green-goddess-dressing/
-
-## Ingredients
-- 240g vegan mayonnaise
-- 60ml vegan buttermilk (1 tsp lemon juice + soy milk up to 60ml)
-- 30ml fresh lime juice
-- 2 tsp capers
-- ½ tsp crushed garlic
-- ½ tsp salt
-- 25g fresh cilantro, packed
-- 25g fresh basil, packed
-- 15ml fresh chives, chopped
-- 2 spring onions, chopped
-- 5ml distilled white vinegar
-- 5ml maple syrup
 
 ## Instructions
 1. Make vegan buttermilk: add 1 tsp lemon juice to a measuring jug, fill with soy milk to 60ml. Set aside for 5 minutes.
 2. Add mayo, buttermilk, lime juice, capers, garlic, salt, cilantro, basil, chives, spring onions, vinegar, and maple syrup to blender.
 3. Blend until perfectly smooth and vibrant green.
 4. Pour into container. Refrigerate.
-
-## Tips & Notes
-- **Makes ~360ml** — about 1½ cups.
-- **Keeps 5 days fridge.** Not freezer-friendly.
-- **Soy milk for buttermilk** — almond works but makes a slightly thinner dressing.
-- **Spring onions = green onions = scallions = salad onions.** Same thing.
-- **Capers are essential** — they give that Caesar-like tang. Don't skip if you can find them.
-- **Distilled white vinegar is best here** — ACV works but white is cleaner tasting.
-- **Uses:** salad dressing, dip, baked potato topping, roasted veg drizzle.
-
-## Tags
-recipe, vegan, dressing

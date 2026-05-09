@@ -1,37 +1,65 @@
 ---
-type: concept
-title: Recipe Vegan Caesar Dressing
+type: recipe
+title: Vegan Caesar Dressing
+source: 'https://lovingitvegan.com/vegan-caesar-dressing/'
+ingredients:
+  - name: mustard
+    unit: ml
+    category: pantry
+    quantity: 15
+    canonical: mustard
+  - name: nutritional yeast
+    unit: g
+    category: dairy_alt
+    quantity: 30
+    canonical: nutritional yeast
+  - name: mayonnaise
+    unit: g
+    category: dairy_alt
+    quantity: 120
+    canonical: mayonnaise
+  - name: garlic
+    unit: ml
+    category: produce
+    quantity: 5
+    canonical: garlic
+  - name: caper
+    unit: tsp
+    category: canned_jarred
+    quantity: 2
+    canonical: caper
+  - name: lemon
+    unit: ml
+    category: produce
+    quantity: 30
+    canonical: lemon
+  - name: soy sauce
+    unit: ml
+    category: pantry
+    quantity: 15
+    canonical: soy sauce
+  - name: maple syrup
+    unit: ml
+    category: pantry
+    quantity: 15
+    canonical: maple syrup
+  - name: olive oil
+    unit: ml
+    category: oil_fat
+    quantity: 15
+    canonical: olive oil
+  - name: vinegar
+    unit: ml
+    category: pantry
+    quantity: 5
+    canonical: vinegar
+tags:
+  - Sauce
 ---
 
 # Vegan Caesar Dressing
-
-## Source
-https://lovingitvegan.com/vegan-caesar-dressing/
-
-## Ingredients
-- 15ml Dijon mustard
-- 30g nutritional yeast
-- 120g vegan mayonnaise
-- 5ml crushed garlic
-- 2 tsp capers
-- 30ml lemon juice
-- 15ml soy sauce (or tamari for gluten-free)
-- 15ml maple syrup
-- 15ml extra virgin olive oil
-- 5ml distilled white vinegar
 
 ## Instructions
 1. Add all ingredients to a measuring jug.
 2. Blend with an immersion blender (or transfer to a regular blender) until smooth.
 3. Serve immediately or refrigerate.
-
-## Tips & Notes
-- **Blending (not whisking) is required** — the capers need to be emulsified in. Immersion blender is easiest, regular blender works too.
-- **"Fishy" in a good way** — the capers + nutritional yeast + soy sauce create that umami punch that mimics anchovy + parmesan without using either.
-- **Makes ~1 cup / 240ml.**
-- **Keeps 5 days fridge.** Not freezer-friendly.
-- **Gluten-free?** Use tamari instead of soy sauce.
-- **Uses:** Caesar salad (obviously), any green salad, or as a dip for chips/veg.
-
-## Tags
-recipe, vegan, dressing

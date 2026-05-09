@@ -1,31 +1,78 @@
 ---
-type: concept
-title: Recipe German Potato Salad
+type: recipe
+title: Vegan German Potato Salad
+source: 'https://lovingitvegan.com/vegan-german-potato-salad/'
+ingredients:
+  - name: red potatoes
+    unit: kg
+    category: grain
+    quantity: 1
+    canonical: red potatoes
+  - name: 'salt, for boiling'
+    unit: tsp
+    category: oil_fat
+    quantity: 2
+    canonical: 'salt, for boiling'
+  - name: olive oil
+    unit: None
+    category: oil_fat
+    quantity: None
+    canonical: olive oil
+  - name: onion
+    unit: None
+    category: produce
+    quantity: None
+    canonical: onion
+  - name: vinegar
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: vinegar
+  - name: maple syrup
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: maple syrup
+  - name: mustard
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: mustard
+  - name: spring onion
+    unit: None
+    category: produce
+    quantity: 2
+    canonical: spring onion
+  - name: dill
+    unit: tbsp
+    category: produce
+    quantity: 3
+    canonical: dill
+  - name: crispy fried onion
+    unit: tbsp
+    category: produce
+    quantity: 4
+    canonical: crispy fried onion
+  - name: hickory smoked sea salt
+    unit: tsp
+    category: pantry
+    quantity: ½
+    canonical: hickory smoked sea salt
+  - name: salt
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: salt
+  - name: black pepper
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: black pepper
+tags:
+  - Salad
 ---
 
 # Vegan German Potato Salad
-
-## Source
-https://lovingitvegan.com/vegan-german-potato-salad/
-
-## Ingredients
-### Potatoes
-- 1kg baby red potatoes (try to get even-sized)
-- 2 tsp salt, for boiling
-
-### Dressing / Warm Vinaigrette
-- Olive oil (2 Tbsp / 30ml for sautéing onions + ¼ cup / 60ml for dressing)
-- Red onion, sliced (amount not specified — use 1 medium, ~150g)
-- White vinegar (amount not specified — use ~30ml / 2 Tbsp)
-- Maple syrup (amount not specified — use ~15ml / 1 Tbsp)
-- Dijon mustard (amount not specified — use ~15ml / 1 Tbsp)
-
-### Toppings
-- 2 spring onions, sliced
-- 3 Tbsp fresh dill, finely chopped
-- 4 Tbsp crispy fried onions
-- ½ tsp hickory smoked sea salt (Maldon recommended)
-- Salt and black pepper, to taste
 
 ## Instructions
 1. Place baby potatoes in large pot of cold water. Add 2 tsp salt. Bring to boil.
@@ -38,16 +85,3 @@ https://lovingitvegan.com/vegan-german-potato-salad/
 8. Add potato slices. Gently toss ~1 minute until well coated and potatoes absorb some dressing. Be careful not to break them.
 9. Add spring onions, fresh dill, crispy onions, and hickory smoked salt. Gently mix.
 10. Season with salt and pepper. Serve warm or at room temperature.
-
-## Tips & Notes
-- **Served warm** — unlike mayo-based potato salads, this is a warm/room-temp dish.
-- **Keeps 4–5 days fridge.** Bring to room temp or gently reheat before serving.
-- **Make-ahead friendly** — flavors actually improve overnight.
-- **Smoked salt is the secret ingredient** — gives that bacon-like smokiness without bacon.
-- **Waxy potatoes work best** — red potatoes or other waxy varieties hold shape. Russets will fall apart.
-- **Fresh dill is best** — if using dried, use 2 tsp.
-- **Crispy onions add texture** — can omit if preferred.
-- **Perfect with:** Vegan sausage, grilled tofu, or as a standalone main.
-
-## Tags
-recipe, vegan, salad, potato, german, side, warm

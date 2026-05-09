@@ -1,31 +1,83 @@
 ---
-type: concept
+type: recipe
 title: Rjómalöguð vegan sveppasúpa
+source: 'https://www.veganistur.is/blogg/2021/12/1/vegan-sveppasupa'
+ingredients:
+  - name: plant butter
+    unit: g
+    category: oil_fat
+    quantity: 50
+    canonical: plant butter
+  - name: oil
+    unit: tbsp
+    category: oil_fat
+    quantity: 1
+    canonical: oil
+  - name: shallot
+    unit: None
+    category: produce
+    quantity: 4
+    canonical: shallot
+  - name: garlic
+    unit: clove
+    category: produce
+    quantity: 2
+    canonical: garlic
+  - name: mushroom
+    unit: g
+    category: produce
+    quantity: 500
+    canonical: mushroom
+  - name: white wine
+    unit: dl
+    category: pantry
+    quantity: 1
+    canonical: white wine
+  - name: hveiti
+    unit: tbsp
+    category: other
+    quantity: 4
+    canonical: hveiti
+  - name: þurrkað thyme
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: þurrkað thyme
+  - name: salt og pipar
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: salt og pipar
+  - name: mushroom bouillon
+    unit: None
+    category: produce
+    quantity: 1
+    canonical: mushroom bouillon
+  - name: soy sauce
+    unit: tbsp
+    category: pantry
+    quantity: 1
+    canonical: soy sauce
+  - name: water
+    unit: ml
+    category: pantry
+    quantity: 300
+    canonical: water
+  - name: vegan milk
+    unit: ml
+    category: dairy_alt
+    quantity: 500
+    canonical: vegan milk
+  - name: plant-based cooking cream
+    unit: ml
+    category: dairy_alt
+    quantity: 300
+    canonical: plant-based cooking cream
+tags:
+  - Soup
 ---
 
 # Rjómalöguð vegan sveppasúpa
-(Creamy Vegan Mushroom Soup)
-
-## Source
-https://www.veganistur.is/blogg/2021/12/1/vegan-sveppasupa
-
-## Ingredients
-- 50 g smjörlíki (vegan butter)
-- 1 msk olía
-- 4 skallotlaukar (shallots)
-- 2–3 hvítlauksgeirar
-- 500 g sveppir (mushrooms)
-- 1 dl hvítvín (white wine)
-- 4 msk hveiti (flour)
-- 1–2 greinar ferskt timían (fresh thyme)
-- 1 tsk þurrkað timían
-- Salt og pipar
-- 1 sveppateningur
-- 1–2 grænmetisteningar
-- 1 msk sojasósa
-- 300 ml vatn
-- 500 ml vegan mjólk (ósæt, e.g., Oatly haframjólk)
-- 300–400 ml vegan matreiðslurjómi (cooking cream)
 
 ## Instructions
 1. Hitið smjörlíki og olíu á pönnu.
@@ -39,11 +91,3 @@ https://www.veganistur.is/blogg/2021/12/1/vegan-sveppasupa
 9. Myljið sveppakraftinn og grænmetiskraftinn út í svo þeir leysist vel upp.
 10. Hellið mjólkinni og sojasósunni út í og leyfið súpunni að malla í 15–20 mín.
 11. Bætið að lokum rjómanum út í. Látið suðuna koma upp og takið af hellunni.
-
-## Tips & Notes
-- **Serves ~4–6.** Great for dinner parties or Christmas Eve starter.
-- **Texture:** The author prefers keeping mushroom chunks (not blending) — thick and chunky.
-- **Thyme:** Fresh thyme is a "must" for her but optional if you don't like it.
-- **Make-ahead:** If making a day ahead (e.g., for Christmas), wait to add the cream until reheating just before serving.
-- **Wine:** "Það er eitthvað við blönduna af sveppum, rjóma og hvítvíni. Hún slær alltaf í gegn."
-- **Serving:** Always with good bread.

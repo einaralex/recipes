@@ -1,36 +1,78 @@
 ---
-type: concept
-title: Recipe Kale Salad
+type: recipe
+title: Vegan Kale Salad with Quinoa
+source: 'https://lovingitvegan.com/vegan-kale-salad/'
+ingredients:
+  - name: 'quinoa, dry weight'
+    unit: g
+    category: grain
+    quantity: 170
+    canonical: 'quinoa, dry weight'
+  - name: water
+    unit: ml
+    category: pantry
+    quantity: 480
+    canonical: water
+  - name: 'kale, stems removed'
+    unit: g
+    category: produce
+    quantity: 140
+    canonical: 'kale, stems removed'
+  - name: olive oil
+    unit: ml
+    category: oil_fat
+    quantity: 15
+    canonical: olive oil
+  - name: lemon
+    unit: ml
+    category: produce
+    quantity: 15
+    canonical: lemon
+  - name: salt
+    unit: tsp
+    category: pantry
+    quantity: ⅛
+    canonical: salt
+  - name: tomatoes
+    unit: None
+    category: produce
+    quantity: None
+    canonical: tomatoes
+  - name: tomatoes
+    unit: None
+    category: produce
+    quantity: 10
+    canonical: tomatoes
+  - name: 'pitted green olives, halved'
+    unit: None
+    category: canned_jarred
+    quantity: 10
+    canonical: 'pitted green olives, halved'
+  - name: walnut
+    unit: None
+    category: nut_seed
+    quantity: 15
+    canonical: walnut
+  - name: avocado
+    unit: None
+    category: produce
+    quantity: None
+    canonical: avocado
+  - name: cilantro
+    unit: None
+    category: produce
+    quantity: None
+    canonical: cilantro
+  - name: tahini
+    unit: None
+    category: nut_seed
+    quantity: None
+    canonical: tahini
+tags:
+  - Salad
 ---
 
 # Vegan Kale Salad with Quinoa
-
-## Source
-https://lovingitvegan.com/vegan-kale-salad/
-
-## Ingredients
-### Quinoa
-- 170g quinoa, dry weight
-- 480ml water
-
-### Kale Base
-- 140g kale, stems removed (~5 packed cups)
-- 15ml extra virgin olive oil (1 Tbsp)
-- 15ml lemon juice (1 Tbsp)
-- ⅛ tsp salt
-
-### Salad Additions
-- 10 cherry tomatoes, halved
-- 10 sun-dried tomatoes, sliced
-- 10 pitted green olives, halved
-- 15 walnuts, chopped
-
-### Serving
-- 1–2 medium avocados, sliced
-- Fresh cilantro
-
-### Dressing
-- [[recipe-tahini-salad-dressing|Tahini Salad Dressing]]
 
 ## Instructions
 1. **Cook quinoa:** Add quinoa + water to pot. Bring to boil, reduce to low, cover, simmer ~15 min until tender. Fluff with fork.
@@ -39,12 +81,3 @@ https://lovingitvegan.com/vegan-kale-salad/
 4. Add cooked quinoa. Toss together.
 5. Prepare tahini salad dressing.
 6. Serve in bowls or platter topped with sliced avocado, fresh cilantro, and drizzled dressing.
-
-## Tips & Notes
-- **Massaging kale is non-negotiable** — it breaks down tough fibers and makes it edible-raw rather than chewy-raw.
-- **Serves 4 as main, 8 as appetizer/side.**
-- **Keeps 2–3 days fridge** if you leave avocado out and add per serving.
-- **Not a cilantro fan?** Parsley works too.
-
-## Tags
-recipe, vegan, salad, quinoa, main, kale

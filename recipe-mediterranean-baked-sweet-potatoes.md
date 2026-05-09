@@ -1,111 +1,117 @@
 ---
-type: concept
+type: recipe
 title: Mediterranean Baked Sweet Potatoes
-source: https://minimalistbaker.com/mediterranean-baked-sweet-potatoes/
+source: 'https://minimalistbaker.com/mediterranean-baked-sweet-potatoes/'
 ingredients:
-- name: medium sweet potatoes, scrubbed
-  quantity: 4
-  unit: None
-  canonical: sweet potatoes, scrubbed
-- name: olive oil
-  quantity: None
-  unit: None
-  canonical: olive oil
-  optional: false
-- name: salt
-  quantity: None
-  unit: None
-  canonical: salt
-  optional: false
-- name: chickpeas
-  quantity: 1
-  unit: can
-  canonical: chickpeas
-- name: tomatoes
-  quantity: 1
-  unit: cup
-  canonical: tomatoes
-- name: cucumber
-  quantity: ½
-  unit: None
-  canonical: cucumber
-  description: diced
-- name: onion
-  quantity: None
-  unit: None
-  canonical: onion
-- name: kalamata olives
-  quantity: ¼
-  unit: cup
-  canonical: kalamata olives
-  description: pitted sliced
-- name: parsley
-  quantity: 2
-  unit: tbsp
-  canonical: parsley
-  description: chopped
-  optional: true
-- name: lemon
-  quantity: 1
-  unit: tbsp
-  canonical: lemon
-  optional: false
-- name: olive oil
-  quantity: 1
-  unit: tbsp
-  canonical: olive oil
-  optional: false
-- name: salt
-  quantity: None
-  unit: None
-  canonical: salt
-  optional: false
-- name: pepper
-  quantity: None
-  unit: None
-  canonical: pepper
-  optional: false
-- name: tahini
-  quantity: ¼
-  unit: cup
-  canonical: tahini
-- name: lemon
-  quantity: 1-2
-  unit: tbsp
-  canonical: lemon
-  optional: false
-- name: warm water
-  quantity: 1-2
-  unit: tbsp
-  canonical: warm water
-  note: to thin
-- name: small clove garlic
-  quantity: 1
-  unit: None
-  canonical: clove garlic
-  description: minced
-  note: optional
-  optional: true
-- name: of salt
-  quantity: None
-  unit: pinch
-  canonical: of salt
-- name: parsley
-  quantity: None
-  unit: None
-  canonical: parsley
-  note: or cilantro
-  optional: true
-- name: sprinkle of cumin'atar
-  quantity: None
-  unit: None
-  canonical: sprinkle of cumin'atar
-  note: or za'atar
-- name: chili flakes
-  quantity: None
-  unit: None
-  canonical: chili flakes
+  - name: 'sweet potatoes, scrubbed'
+    unit: None
+    category: grain
+    quantity: 4
+    canonical: 'sweet potatoes, scrubbed'
+  - name: olive oil
+    unit: None
+    category: oil_fat
+    quantity: None
+    canonical: olive oil
+  - name: salt
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: salt
+  - name: chickpeas
+    unit: can
+    category: protein
+    quantity: 1
+    canonical: chickpeas
+  - name: tomatoes
+    unit: cup
+    category: produce
+    quantity: 1
+    canonical: tomatoes
+  - name: cucumber
+    unit: None
+    category: produce
+    quantity: ½
+    canonical: cucumber
+  - name: onion
+    unit: None
+    category: produce
+    quantity: None
+    canonical: onion
+  - name: kalamata olives
+    unit: cup
+    category: canned_jarred
+    quantity: ¼
+    canonical: kalamata olives
+  - name: parsley
+    unit: tbsp
+    category: produce
+    quantity: 2
+    canonical: parsley
+  - name: lemon
+    unit: tbsp
+    category: produce
+    quantity: 1
+    canonical: lemon
+  - name: olive oil
+    unit: tbsp
+    category: oil_fat
+    quantity: 1
+    canonical: olive oil
+  - name: salt
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: salt
+  - name: pepper
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: pepper
+  - name: tahini
+    unit: cup
+    category: nut_seed
+    quantity: ¼
+    canonical: tahini
+  - name: lemon
+    unit: tbsp
+    category: produce
+    quantity: 1-2
+    canonical: lemon
+  - name: warm water
+    unit: tbsp
+    category: pantry
+    quantity: 1-2
+    canonical: warm water
+  - name: clove garlic
+    unit: None
+    category: produce
+    quantity: 1
+    canonical: clove garlic
+  - name: of salt
+    unit: pinch
+    category: pantry
+    quantity: None
+    canonical: of salt
+  - name: parsley
+    unit: None
+    category: produce
+    quantity: None
+    canonical: parsley
+  - name: sprinkle of cumin'atar
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: sprinkle of cumin'atar
+  - name: chili flakes
+    unit: None
+    category: produce
+    quantity: None
+    canonical: chili flakes
+tags:
+  - Baked
 ---
+
 # Mediterranean Baked Sweet Potatoes
 
 ## Instructions
@@ -128,4 +134,3 @@ ingredients:
 9. **Load potatoes:** Spoon chickpea salad generously over each split sweet potato
 10. **Drizzle:** Pour tahini sauce over the top
 11. **Garnish:** Sprinkle with fresh herbs, cumin, or red pepper flakes
-

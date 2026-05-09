@@ -1,33 +1,99 @@
 ---
-type: concept
+type: recipe
 title: Easy Thai Pumpkin Curry
+source: 'https://lovingitvegan.com/easy-thai-pumpkin-curry/'
+ingredients:
+  - name: sesame oil
+    unit: ml
+    category: oil_fat
+    quantity: 30
+    canonical: sesame oil
+  - name: onion
+    unit: None
+    category: produce
+    quantity: None
+    canonical: onion
+  - name: garlic
+    unit: clove
+    category: produce
+    quantity: 3
+    canonical: garlic
+  - name: ginger
+    unit: tbsp
+    category: produce
+    quantity: 1
+    canonical: ginger
+  - name: red curry paste
+    unit: tbsp
+    category: other
+    quantity: 1
+    canonical: red curry paste
+  - name: pumpkin
+    unit: g
+    category: produce
+    quantity: 900
+    canonical: pumpkin
+  - name: coconut
+    unit: ml
+    category: produce
+    quantity: 400
+    canonical: coconut
+  - name: vegetable broth
+    unit: ml
+    category: pantry
+    quantity: 240
+    canonical: vegetable broth
+  - name: spinach
+    unit: g
+    category: produce
+    quantity: 90
+    canonical: spinach
+  - name: salted cashew
+    unit: g
+    category: nut_seed
+    quantity: 140
+    canonical: salted cashew
+  - name: cilantro
+    unit: g
+    category: produce
+    quantity: 30
+    canonical: cilantro
+  - name: sugar
+    unit: tbsp
+    category: pantry
+    quantity: ½
+    canonical: sugar
+  - name: sea salt
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: sea salt
+  - name: ground black pepper
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: ground black pepper
+  - name: rice
+    unit: None
+    category: grain
+    quantity: None
+    canonical: rice
+  - name: salted cashew
+    unit: None
+    category: nut_seed
+    quantity: None
+    canonical: salted cashew
+  - name: cilantro
+    unit: None
+    category: produce
+    quantity: None
+    canonical: cilantro
+tags:
+  - Asian
+  - Curry
 ---
 
 # Easy Thai Pumpkin Curry
-
-## Source
-https://lovingitvegan.com/easy-thai-pumpkin-curry/
-
-## Ingredients
-- 30ml sesame oil (2 Tbsp)
-- 1 medium onion, chopped
-- 3 cloves garlic, crushed
-- 1 Tbsp fresh ginger, minced
-- 1 Tbsp Thai red curry paste
-- 900g pumpkin, peeled and chopped (~2 lb) — buy pre-cut to save time
-- 400ml canned full-fat unsweetened coconut milk (1 can, 14 oz)
-- 240ml vegetable stock (1 cup)
-- 90g baby spinach, chopped (3 cups)
-- 140g roasted salted cashews (1 cup)
-- 30g fresh cilantro, chopped (~½ cup)
-- ½ Tbsp coconut sugar or brown sugar
-- ¼ tsp sea salt (or to taste)
-- ¼ tsp ground black pepper (or to taste)
-
-### For Serving
-- Basmati rice
-- Roasted salted cashews, crushed
-- Fresh cilantro, chopped
 
 ## Instructions
 1. Sauté onion in sesame oil until softened.
@@ -39,11 +105,3 @@ https://lovingitvegan.com/easy-thai-pumpkin-curry/
 7. Add coconut sugar, salt, and pepper.
 8. Add roasted salted cashews and cilantro. Stir.
 9. Serve over basmati rice, topped with crushed cashews and fresh cilantro.
-
-## Tips & Notes
-- **Serves 4.** Quick, simple, and Thai-inspired.
-- **Curry paste:** Check brand for vegan friendliness — not all are vegan.
-- **Salt & pepper:** Don’t be shy. If bland, add more.
-- **Prep time:** Assumes pre-peeled and chopped pumpkin.
-- **Fridge:** 4–5 days. **Freezer:** 3 months.
-- Nutrition per serve (excl. rice): 547 kcal, 36g carbs, 11g protein, 45g fat.

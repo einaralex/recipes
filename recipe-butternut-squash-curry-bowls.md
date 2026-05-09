@@ -1,34 +1,104 @@
 ---
-type: concept
+type: recipe
 title: Butternut Squash Curry Bowls
+source: 'https://lovingitvegan.com/butternut-squash-curry-bowls/'
+ingredients:
+  - name: 'olive oil, virgin'
+    unit: ml
+    category: oil_fat
+    quantity: 30
+    canonical: 'olive oil, virgin'
+  - name: onion
+    unit: None
+    category: produce
+    quantity: None
+    canonical: onion
+  - name: garlic
+    unit: clove
+    category: produce
+    quantity: 4
+    canonical: garlic
+  - name: ginger
+    unit: ml
+    category: produce
+    quantity: 30
+    canonical: ginger
+  - name: curry powder
+    unit: ml
+    category: pantry
+    quantity: 30
+    canonical: curry powder
+  - name: ground coriander
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: ground coriander
+  - name: turmeric
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: turmeric
+  - name: chili flakes
+    unit: tsp
+    category: produce
+    quantity: ¼
+    canonical: chili flakes
+  - name: butternut squash
+    unit: g
+    category: produce
+    quantity: 800
+    canonical: butternut squash
+  - name: tomatoes
+    unit: g
+    category: produce
+    quantity: 400
+    canonical: tomatoes
+  - name: coconut
+    unit: ml
+    category: produce
+    quantity: 400
+    canonical: coconut
+  - name: × 15-ounce can chickpea
+    unit: None
+    category: protein
+    quantity: 1
+    canonical: × 15-ounce can chickpea
+  - name: sugar
+    unit: tbsp
+    category: pantry
+    quantity: ½
+    canonical: sugar
+  - name: spinach
+    unit: g
+    category: produce
+    quantity: 60
+    canonical: spinach
+  - name: rice
+    unit: None
+    category: grain
+    quantity: None
+    canonical: rice
+  - name: cashew
+    unit: None
+    category: nut_seed
+    quantity: None
+    canonical: cashew
+  - name: cilantro
+    unit: None
+    category: produce
+    quantity: None
+    canonical: cilantro
+  - name: lime wedges
+    unit: None
+    category: other
+    quantity: None
+    canonical: lime wedges
+tags:
+  - Bowl
+  - Curry
 ---
 
 # Butternut Squash Curry Bowls
-
-## Source
-https://lovingitvegan.com/butternut-squash-curry-bowls/
-
-## Ingredients
-- 30ml olive oil (2 Tbsp), extra virgin
-- 1 medium onion, chopped
-- 4 cloves garlic, crushed
-- 30ml fresh ginger, finely grated (2 Tbsp)
-- 30ml mild curry powder (2 Tbsp)
-- ¼ tsp ground coriander
-- ¼ tsp turmeric
-- ¼ tsp red pepper flakes (chili flakes)
-- 800g butternut squash, peeled and chopped (~5 cups, ~1 large squash)
-- 400g crushed tomatoes (14 oz) — or canned chopped tomatoes
-- 400ml canned full-fat unsweetened coconut milk
-- 1 × 15-ounce can chickpeas, drained (~425g) — or 1½ cups cooked chickpeas
-- ½ Tbsp coconut sugar or light brown sugar
-- 60g baby spinach (2 cups), chopped
-
-### For Serving
-- Basmati rice
-- Roasted salted cashews (or peanuts)
-- Fresh cilantro, chopped
-- Lime wedges
 
 ## Instructions
 1. Sauté onion in olive oil until softened.
@@ -39,10 +109,3 @@ https://lovingitvegan.com/butternut-squash-curry-bowls/
 6. Add chickpeas and coconut sugar. Simmer a few minutes.
 7. Stir in baby spinach until just wilted.
 8. Serve over basmati rice, topped with cashews, cilantro, and lime wedges.
-
-## Tips & Notes
-- **Serves 4–6.** Great for meal prep.
-- **Pumpkin/sweet potato swap:** Works well as substitute for butternut squash.
-- **Oil-free:** Sauté onion in water or vegetable stock instead.
-- **Fridge:** 3–4 days. **Freezer:** 3 months.
-- Nutrition per serve (excl. rice): 532 kcal, 56g carbs, 12g protein, 34g fat.

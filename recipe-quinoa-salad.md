@@ -1,36 +1,103 @@
 ---
-type: concept
-title: Recipe Quinoa Salad
+type: recipe
+title: Vegan Quinoa Salad
+source: 'https://lovingitvegan.com/quinoa-salad/'
+ingredients:
+  - name: uncooked quinoa
+    unit: g
+    category: grain
+    quantity: 170
+    canonical: uncooked quinoa
+  - name: 'water, for cooking quinoa'
+    unit: ml
+    category: grain
+    quantity: 480
+    canonical: 'water, for cooking quinoa'
+  - name: shredded romaine lettuce
+    unit: cup
+    category: produce
+    quantity: 3
+    canonical: shredded romaine lettuce
+  - name: cucumber
+    unit: None
+    category: produce
+    quantity: 2
+    canonical: cucumber
+  - name: green olives
+    unit: None
+    category: canned_jarred
+    quantity: 16
+    canonical: green olives
+  - name: green halved
+    unit: None
+    category: other
+    quantity: 16
+    canonical: green halved
+  - name: tomatoes
+    unit: None
+    category: produce
+    quantity: None
+    canonical: tomatoes
+  - name: yellow bell pepper
+    unit: None
+    category: produce
+    quantity: 1
+    canonical: yellow bell pepper
+  - name: avocado
+    unit: None
+    category: produce
+    quantity: 2
+    canonical: avocado
+  - name: 'fresh lime, squeezed'
+    unit: None
+    category: other
+    quantity: ½
+    canonical: 'fresh lime, squeezed'
+  - name: chives
+    unit: g
+    category: produce
+    quantity: 15
+    canonical: chives
+  - name: sesame oil
+    unit: ml
+    category: oil_fat
+    quantity: 15
+    canonical: sesame oil
+  - name: soy sauce
+    unit: ml
+    category: pantry
+    quantity: 30
+    canonical: soy sauce
+  - name: maple syrup
+    unit: ml
+    category: pantry
+    quantity: 30
+    canonical: maple syrup
+  - name: garlic
+    unit: tsp
+    category: produce
+    quantity: 1
+    canonical: garlic
+  - name: sliced avocado
+    unit: None
+    category: produce
+    quantity: None
+    canonical: sliced avocado
+  - name: lime
+    unit: None
+    category: produce
+    quantity: None
+    canonical: lime
+  - name: oregano
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: oregano
+tags:
+  - Salad
 ---
 
 # Vegan Quinoa Salad
-
-## Source
-https://lovingitvegan.com/quinoa-salad/
-
-## Ingredients
-### Quinoa Salad
-- 170g uncooked quinoa (makes ~3 cups cooked)
-- 480ml water, for cooking quinoa
-- 3 cups shredded romaine lettuce
-- 2 small cucumbers, sliced
-- 16 green olives, pitted and halved
-- 16 cherry tomatoes, halved
-- 1 medium yellow bell pepper, sliced
-- 2 medium avocados, peeled and sliced
-- ½ small fresh lime, squeezed (~15ml / 1 Tbsp juice)
-- 15g chives, chopped (~¼ cup)
-
-### Sesame Soy Dressing
-- 15ml sesame oil (1 Tbsp) — toasted sesame oil preferred
-- 30ml soy sauce (2 Tbsp)
-- 30ml maple syrup (2 Tbsp)
-- 1 tsp crushed garlic
-
-### Decoration
-- Sliced avocado
-- Fresh lime
-- Sprinkle dried oregano
 
 ## Instructions
 1. **Cook quinoa:** Add 170g quinoa + 480ml water to a pot. Bring to boil, reduce heat to low, cover, simmer ~15 min until tender and water absorbed. Fluff with fork.
@@ -39,13 +106,3 @@ https://lovingitvegan.com/quinoa-salad/
 4. **Dressing:** Whisk sesame oil, soy sauce, maple syrup, and crushed garlic in a bowl.
 5. Pour dressing over salad. Mix in.
 6. Garnish with sliced avocado, fresh lime wedges, and a sprinkle of oregano.
-
-## Tips & Notes
-- **Very filling** — quinoa + avocado makes this a substantial meal.
-- **Keeps 2–3 days fridge** if you keep avocado and dressing separate until serving.
-- **Toasted sesame oil is best** but regular sesame oil works.
-- **Gluten-free:** Use tamari instead of soy sauce.
-- **Prep time includes cooking quinoa** (~15 min) — chop veggies while it simmers.
-
-## Tags
-recipe, vegan, salad, quinoa, main

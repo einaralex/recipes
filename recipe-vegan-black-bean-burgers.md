@@ -1,34 +1,103 @@
 ---
-type: concept
+type: recipe
 title: Vegan Black Bean Burgers
+source: 'https://lovingitvegan.com/vegan-black-bean-burgers/'
+ingredients:
+  - name: walnut
+    unit: g
+    category: nut_seed
+    quantity: 100
+    canonical: walnut
+  - name: onion
+    unit: None
+    category: produce
+    quantity: None
+    canonical: onion
+  - name: garlic
+    unit: tsp
+    category: produce
+    quantity: 1
+    canonical: garlic
+  - name: olive oil
+    unit: ml
+    category: oil_fat
+    quantity: 15
+    canonical: olive oil
+  - name: black beans
+    unit: can
+    category: protein
+    quantity: 1
+    canonical: black beans
+  - name: bell pepper
+    unit: tsp
+    category: produce
+    quantity: ½
+    canonical: bell pepper
+  - name: coriander powder
+    unit: tsp
+    category: pantry
+    quantity: ½
+    canonical: coriander powder
+  - name: cumin
+    unit: tsp
+    category: pantry
+    quantity: ½
+    canonical: cumin
+  - name: onion powder
+    unit: tsp
+    category: produce
+    quantity: ½
+    canonical: onion powder
+  - name: garlic powder
+    unit: tsp
+    category: produce
+    quantity: ½
+    canonical: garlic powder
+  - name: tomato paste
+    unit: ml
+    category: produce
+    quantity: 30
+    canonical: tomato paste
+  - name: salt
+    unit: tsp
+    category: pantry
+    quantity: ½
+    canonical: salt
+  - name: ground black pepper
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: ground black pepper
+  - name: all-purpose flour
+    unit: g
+    category: pantry
+    quantity: 63
+    canonical: all-purpose flour
+  - name: olive oil for frying
+    unit: ml
+    category: oil_fat
+    quantity: 30
+    canonical: olive oil for frying
+  - name: vegan barbecue sauce for basting
+    unit: ml
+    category: pantry
+    quantity: 30
+    canonical: vegan barbecue sauce for basting
+  - name: hamburger bun
+    unit: None
+    category: grain
+    quantity: None
+    canonical: hamburger bun
+  - name: onion
+    unit: None
+    category: produce
+    quantity: None
+    canonical: onion
+tags:
+  - Burger
 ---
 
 # Vegan Black Bean Burgers
-
-## Source
-https://lovingitvegan.com/vegan-black-bean-burgers/
-
-## Ingredients
-- 100g walnuts (~1 cup)
-- 1 medium onion, chopped
-- 1 tsp crushed garlic
-- 15ml olive oil (1 Tbsp)
-- 1 × 15-ounce can black beans (~425g), drained very well
-- ½ tsp smoked paprika
-- ½ tsp coriander powder
-- ½ tsp cumin
-- ½ tsp onion powder
-- ½ tsp garlic powder
-- 30ml tomato paste (2 Tbsp)
-- ½ tsp salt
-- ¼ tsp ground black pepper
-- 63g all-purpose flour (~½ cup) — adjust as needed
-- 30ml olive oil (2 Tbsp) for frying
-- 30ml vegan barbecue sauce (2 Tbsp) for basting
-
-### For Serving (Optional)
-- Hamburger buns
-- Lettuce, pickles, sliced tomato, guacamole, sliced red onion
 
 ## Instructions
 1. **Walnuts:** Process to crumbly texture. Transfer to mixing bowl.
@@ -39,11 +108,3 @@ https://lovingitvegan.com/vegan-black-bean-burgers/
 6. **Chill:** Freeze 30 min to firm up.
 7. **Fry:** Heat olive oil. Fry 5 min per side, brushing BBQ sauce on top after first flip. Cook 5 min on second side.
 8. **Serve:** On buns with toppings.
-
-## Tips & Notes
-- **Makes 4 thick patties** (or 6 thinner/crispier).
-- **Drain beans VERY well** — wet beans = more flour needed.
-- **Flour is flexible:** ½ cup usually enough, but may need 2 extra Tbsp.
-- **Freeze:** Patties can be frozen cooked or uncooked. Thaw overnight.
-- **Gluten-free:** Swap to GF flour blend (untested but likely fine).
-- Nutrition per burger (patty only): 434 kcal, 39.4g carbs, 11.2g protein, 27.1g fat.

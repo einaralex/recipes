@@ -26,8 +26,6 @@ Central index for all stored recipes. Each recipe gets its own page slugged as `
 - [[recipe-butternut-squash-mac-cheese|Vegan Butternut Squash Mac and Cheese]]
 - [[recipe-peanut-stew-kidney-beans|Peanut Stew with Kidney Beans]]
 - [[recipe-black-bean-sweet-potato-enchilada|Black Bean & Sweet Potato Enchiladas]] — three-part build: cheese sauce + enchilada sauce + filling
-- [[recipe-baked-nachos-vegan-mince|Baked Nachos with Vegan Mince]] — party / snack
-- [[recipe-lentil-ragu|Lentil Ragu]] — mushroom-lentil tomato sauce with pappardelle, very hearty
 - [[recipe-the-easiest-vegan-lasagna|The Easiest Vegan Lasagna]] — layered tomato + bechamel, spinach sheets, feeds 8
 - [[recipe-vegan-black-bean-burgers|Vegan Black Bean Burgers]] — firm grillable patties with walnuts + spices
 - [[recipe-vegan-chili|The Best Vegan Chili]] — black + kidney beans, smoky spice, 1 hour
@@ -46,8 +44,6 @@ Central index for all stored recipes. Each recipe gets its own page slugged as `
 - [[recipe-vegan-spaghetti-sauce|Vegan Spaghetti Sauce]] — rich tomato sauce, simmers 1+ hour, 8–12 servings
 - [[recipe-vegan-carbonara|Vegan Carbonara]] — cashew "egg" sauce + smoky mushrooms, under 30 min
 - [[recipe-vegan-pesto-pasta-cherry-tomatoes|Vegan Pesto Pasta with Pan Roasted Cherry Tomatoes]] — green olive pesto, 30 min, serves 4–6
-- [[recipe-vegan-bolognese|Vegan Bolognese]] — tofu + walnut + mushroom + lentil, very hearty
-- [[recipe-lentil-bolognese|Lentil Bolognese]] — veggie-packed with miso, 35 min simmer
 - [[recipe-vegan-alfredo|Vegan Alfredo Sauce (Cheesy Garlic)]] — coconut milk base, very rich, under 30 min
 - [[recipe-vegan-baked-ziti|Vegan Baked Ziti]] — TVP "beef" sauce + nut-free cheese sauce, feeds 8–10, make-ahead
 - [[recipe-vegan-pumpkin-pasta|Vegan Pumpkin Pasta]] — creamy pumpkin + coconut milk sauce, 20 min

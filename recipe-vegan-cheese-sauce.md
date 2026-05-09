@@ -1,37 +1,75 @@
 ---
-type: concept
-title: Recipe Vegan Cheese Sauce
+type: recipe
+title: Simple Vegan Cheese Sauce
+source: 'https://www.veganistur.is/blogg/2022/4/30/einfold-vegan-ostasosa'
+ingredients:
+  - name: cashews overnight
+    unit: g
+    category: nut_seed
+    quantity: 300
+    canonical: cashews overnight
+  - name: plant milk
+    unit: ml
+    category: dairy_alt
+    quantity: 480
+    canonical: plant milk
+  - name: jalapeno
+    unit: slice
+    category: produce
+    quantity: 4
+    canonical: jalapeno
+  - name: jalapeno
+    unit: ml
+    category: produce
+    quantity: 120
+    canonical: jalapeno
+  - name: nutritional yeast
+    unit: g
+    category: dairy_alt
+    quantity: 120
+    canonical: nutritional yeast
+  - name: garlic
+    unit: clove
+    category: produce
+    quantity: 2
+    canonical: garlic
+  - name: onion powder
+    unit: tsp
+    category: produce
+    quantity: 1
+    canonical: onion powder
+  - name: bell pepper
+    unit: tsp
+    category: produce
+    quantity: 1
+    canonical: bell pepper
+  - name: turmeric
+    unit: tsp
+    category: pantry
+    quantity: ½
+    canonical: turmeric
+  - name: vinegar
+    unit: ml
+    category: pantry
+    quantity: 10
+    canonical: vinegar
+  - name: salt
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: salt
+  - name: pepper
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: pepper
+tags:
+  - Sauce
 ---
 
 # Simple Vegan Cheese Sauce
-
-## Source
-https://www.veganistur.is/blogg/2022/4/30/einfold-vegan-ostasosa
-
-## Ingredients
-- 300g cashews, soaked overnight (or 1 hour in boiling water — if your blender is less powerful, soak overnight)
-- 480ml oat milk or other unsweetened vegan milk
-- 4 slices pickled jalapeño
-- 120ml brine from the jalapeño jar
-- 120g nutritional yeast
-- 2 cloves garlic
-- 1 tsp onion powder
-- 1 tsp paprika
-- ½ tsp turmeric
-- 10ml apple cider vinegar
-- Salt & pepper, to taste
 
 ## Instructions
 1. Soak cashews: if using a high-speed blender, 1 hour in boiling water is enough. For weaker blenders/food processors, soak overnight.
 2. Drain cashews. Add to blender along with all remaining ingredients.
 3. Blend until completely smooth. Taste and adjust salt/pepper.
-
-## Tips & Notes
-- **Makes a generous batch.** Use half on nachos, save the rest for tacos or burritos later in the week.
-- **Not doing Mexican food?** Skip the jalapeños — they give it that "nacho cheese" flavour.
-- **Also great** poured over baked pasta — Helga María confirms this works.
-- **Keeps** about 5 days in the fridge.
-- **Reheating** — warm gently on the stove. Add a splash of milk if it thickens too much.
-
-## Tags
-recipe, vegan, component

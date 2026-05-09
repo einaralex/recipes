@@ -1,29 +1,79 @@
 ---
-type: concept
-title: Recipe Vegan Alfredo
+type: recipe
+title: Vegan Alfredo Sauce (Cheesy Garlic)
+source: 'https://lovingitvegan.com/cheesy-garlic-vegan-alfredo-30-minutes/'
+ingredients:
+  - name: pasta
+    unit: g
+    category: grain
+    quantity: 226
+    canonical: pasta
+  - name: plant butter
+    unit: g
+    category: oil_fat
+    quantity: 45
+    canonical: plant butter
+  - name: garlic
+    unit: clove
+    category: produce
+    quantity: 3
+    canonical: garlic
+  - name: all-purpose flour
+    unit: tbsp
+    category: pantry
+    quantity: 2
+    canonical: all-purpose flour
+  - name: coconut milk
+    unit: ml
+    category: produce
+    quantity: 400
+    canonical: coconut milk
+  - name: vegetable broth
+    unit: ml
+    category: pantry
+    quantity: 80
+    canonical: vegetable broth
+  - name: black pepper
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: black pepper
+  - name: mustard
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: mustard
+  - name: nutritional yeast
+    unit: g
+    category: dairy_alt
+    quantity: 15
+    canonical: nutritional yeast
+  - name: sea salt
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: sea salt
+  - name: parsley
+    unit: None
+    category: produce
+    quantity: None
+    canonical: parsley
+  - name: black pepper
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: black pepper
+  - name: vegan cheese
+    unit: None
+    category: dairy_alt
+    quantity: None
+    canonical: vegan cheese
+tags:
+  - Pasta
+  - Sauce
 ---
 
 # Vegan Alfredo Sauce (Cheesy Garlic)
-
-## Source
-https://lovingitvegan.com/cheesy-garlic-vegan-alfredo-30-minutes/
-
-## Ingredients
-- 226g fettuccine pasta, dry weight (8 oz)
-- 45g vegan butter (3 Tbsp)
-- 3 cloves garlic, crushed
-- 2 Tbsp all-purpose flour
-- 400ml canned full-fat coconut milk, unsweetened (14 oz can)
-- 80ml vegetable stock/broth (⅓ cup)
-- 1 tsp black pepper
-- 1 tsp Dijon mustard
-- 15g nutritional yeast (¼ cup)
-- Sea salt, to taste
-
-### Serving
-- Fresh parsley, chopped
-- Extra black pepper
-- Vegan parmesan cheese (optional)
 
 ## Instructions
 1. **Cook pasta:** Boil fettuccine per package directions. Drain well and cover. If it starts sticking, toss with a little olive oil.
@@ -33,16 +83,3 @@ https://lovingitvegan.com/cheesy-garlic-vegan-alfredo-30-minutes/
 5. **Thicken:** Stir continuously until sauce begins to boil, then keep stirring until it thickens noticeably. It will thicken more as it cools, so don't wait for it to be perfect.
 6. **Season:** Remove from heat. Add black pepper, Dijon mustard, and nutritional yeast. Whisk in. Add salt to taste.
 7. **Toss:** Toss sauce with cooked fettuccine. Serve with parsley, black pepper, and optional vegan parmesan.
-
-## Tips & Notes
-- **Serves 4.** Under 30 minutes.
-- **Coconut milk: canned, full-fat, unsweetened.** This is critical. Don't use sweetened or light — it will ruin the flavor.
-- **No strong coconut taste** — the garlic, mustard, and nutritional yeast dominate.
-- **Dijon mustard = cheesy depth.** Sub yellow prepared mustard if needed.
-- **Keeps 4–5 days fridge.** Reheat in microwave.
-- **Freezer-friendly 3 months** — freeze sauce separately (not mixed with pasta). Thaw in fridge, reheat stovetop.
-- **Gluten-free:** Use GF all-purpose flour blend + GF pasta.
-- **Coconut allergy?** Sub soy or almond milk (use 400ml total). Result will be less rich but still good.
-
-## Tags
-recipe, vegan, pasta, alfredo, sauce, quick, main, italian

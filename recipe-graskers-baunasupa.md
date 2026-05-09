@@ -1,30 +1,84 @@
 ---
-type: concept
+type: recipe
 title: Graskers- og sætkartöflusúpa með vegan pylsum
+source: >-
+  https://www.veganistur.is/blogg/2023/9/30/graskers-og-stkartfluspa-me-vegan-pylsum
+ingredients:
+  - name: olive oil
+    unit: tbsp
+    category: oil_fat
+    quantity: 2
+    canonical: olive oil
+  - name: onion
+    unit: None
+    category: produce
+    quantity: None
+    canonical: onion
+  - name: garlic
+    unit: None
+    category: produce
+    quantity: None
+    canonical: garlic
+  - name: sweet potatoes
+    unit: None
+    category: grain
+    quantity: 2
+    canonical: sweet potatoes
+  - name: pumpkin
+    unit: None
+    category: produce
+    quantity: ½
+    canonical: pumpkin
+  - name: water
+    unit: l
+    category: pantry
+    quantity: 1½
+    canonical: water
+  - name: coconut milk
+    unit: can
+    category: produce
+    quantity: 2
+    canonical: coconut milk
+  - name: curry powder
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: curry powder
+  - name: turmeric
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: turmeric
+  - name: salt
+    unit: tsp
+    category: pantry
+    quantity: 2
+    canonical: salt
+  - name: vegetable broth
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: vegetable broth
+  - name: plant butter
+    unit: g
+    category: oil_fat
+    quantity: 20
+    canonical: plant butter
+  - name: pakki anamma vegan pylsur
+    unit: None
+    category: other
+    quantity: 1
+    canonical: pakki anamma vegan pylsur
+  - name: spírur
+    unit: None
+    category: other
+    quantity: None
+    canonical: spírur
+tags:
+  - Soup
 ---
 
 # Graskers- og sætkartöflusúpa með vegan pylsum
-(Pumpkin and Sweet Potato Soup with Vegan Sausages)
-
-## Source
-https://www.veganistur.is/blogg/2023/9/30/graskers-og-stkartfluspa-me-vegan-pylsum
-
-## Ingredients
-- 2 msk ólífuolía
-- 3 litlir laukar (eða 1½ venjulegur)
-- 1 heill hvítlaukur (eða 4 hvítlauksrif)
-- 2 frekar litlar sætar kartöflur
-- ½ grasker
-- 1½ líter vatn
-- 2 dósir kókosmjólk
-- 1 tsk karrýduft
-- 1 tsk túrmerik
-- ½–1 tsk chiliflögur
-- 2 tsk salt
-- 2 grænmetisteningar
-- 20 g vegan smjör eða 2 msk ólífuolía
-- 1 pakki Anamma vegan pylsur
-- Spírur (má sleppa)
 
 ## Instructions
 1. Hitið olíu í potti og mýkjið lauk og hvítlauk ásamt kryddunum.
@@ -34,9 +88,3 @@ https://www.veganistur.is/blogg/2023/9/30/graskers-og-stkartfluspa-me-vegan-pyls
 5. Hitið pönnu með vegan smjörinu og steikið pylsumaukið. Hrærið vel, bútið niður maukið jafn óðum þar til það verður að eins konar kurli.
 6. Maukið súpuna með töfrasprota eða í blandara þegar rótargrænmetið er soðið í gegn.
 7. Berið fram með pylsu-kurlinu og spírum.
-
-## Tips & Notes
-- **Serves 4.** Cozy autumn soup.
-- **Serving:** Each person adds their own sausage crumble on top.
-- **Pylsukurlið:** Gives a bit of a "bacon" feel when fried this way.
-- **Served with:** Good bread recommended.

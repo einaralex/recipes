@@ -1,24 +1,63 @@
 ---
-type: concept
-title: Recipe Vegan Kale Pesto
+type: recipe
+title: Vegan Kale Pesto
+source: 'https://lovingitvegan.com/vegan-kale-pesto/'
+ingredients:
+  - name: kale
+    unit: g
+    category: produce
+    quantity: 80
+    canonical: kale
+  - name: pine nut
+    unit: g
+    category: nut_seed
+    quantity: 76
+    canonical: pine nut
+  - name: garlic
+    unit: clove
+    category: produce
+    quantity: 1
+    canonical: garlic
+  - name: lemon
+    unit: ml
+    category: produce
+    quantity: 30
+    canonical: lemon
+  - name: nutritional yeast
+    unit: tbsp
+    category: dairy_alt
+    quantity: 3
+    canonical: nutritional yeast
+  - name: mustard
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: mustard
+  - name: sea salt
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: sea salt
+  - name: ground black pepper
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: ground black pepper
+  - name: olive oil
+    unit: ml
+    category: oil_fat
+    quantity: 60
+    canonical: olive oil
+  - name: maple syrup
+    unit: ml
+    category: pantry
+    quantity: 15
+    canonical: maple syrup
+tags:
+  - Sauce
 ---
 
 # Vegan Kale Pesto
-
-## Source
-https://lovingitvegan.com/vegan-kale-pesto/
-
-## Ingredients
-- 80g kale, chopped, stems removed (~2 packed cups)
-- 76g pine nuts, raw (~½ cup)
-- 1 clove garlic, minced
-- 30ml lemon juice, freshly squeezed (2 Tbsp)
-- 3 tbsp nutritional yeast
-- 1 tsp Dijon mustard
-- ¼ tsp sea salt
-- ¼ tsp ground black pepper
-- 60ml extra virgin olive oil (¼ cup)
-- 15ml maple syrup (1 Tbsp)
 
 ## Instructions
 1. Add lemon juice and minced garlic to a small bowl. Let garlic soak in lemon juice for at least 5 minutes (mellows the raw garlic bite).
@@ -28,16 +67,3 @@ https://lovingitvegan.com/vegan-kale-pesto/
 5. Stop and scrape down sides. Continue processing while drizzling in olive oil.
 6. Process to desired consistency, scraping sides as needed.
 7. Taste and adjust lemon, salt, or pepper if needed.
-
-## Tips & Notes
-- **Makes ~240ml / 1 cup of pesto.**
-- **Ready in 10 minutes** — genuinely fast.
-- **Garlic soak is recommended** — raw garlic can overpower otherwise. 5 min in lemon juice mellows it.
-- **Pine nut toasting is highly recommended** — adds depth. Don't walk away, they burn in seconds.
-- **Maple syrup balances kale bitterness** — haven't tested other sweeteners.
-- **Keeps 1 week fridge** in airtight container. **Freezer-friendly 3 months.**
-- **Uses:** Pasta (any shape), toast/crostini, pizza base, dip, salad dressing, on roasted veggies.
-- **Classic pesto also exists** — this is the kale variation. See source site for classic vegan pesto if preferred.
-
-## Tags
-recipe, vegan, pasta, sauce, pesto, quick, component

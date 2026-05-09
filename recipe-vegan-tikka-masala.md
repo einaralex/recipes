@@ -1,45 +1,138 @@
 ---
-type: concept
+type: recipe
 title: Vegan Tikka Masala
+source: 'https://lovingitvegan.com/vegan-tikka-masala/'
+ingredients:
+  - name: tofu
+    unit: g
+    category: protein
+    quantity: 800
+    canonical: tofu
+  - name: cashew
+    unit: g
+    category: nut_seed
+    quantity: 150
+    canonical: cashew
+  - name: water
+    unit: ml
+    category: pantry
+    quantity: 80
+    canonical: water
+  - name: lemon
+    unit: tbsp
+    category: produce
+    quantity: 1
+    canonical: lemon
+  - name: vinegar
+    unit: tbsp
+    category: pantry
+    quantity: 1
+    canonical: vinegar
+  - name: garam masala
+    unit: tsp
+    category: pantry
+    quantity: 2
+    canonical: garam masala
+  - name: cayenne
+    unit: tsp
+    category: pantry
+    quantity: ¼
+    canonical: cayenne
+  - name: turmeric
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: turmeric
+  - name: salt
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: salt
+  - name: ginger
+    unit: tbsp
+    category: produce
+    quantity: 1
+    canonical: ginger
+  - name: garlic
+    unit: clove
+    category: produce
+    quantity: 4
+    canonical: garlic
+  - name: plant butter
+    unit: ml
+    category: oil_fat
+    quantity: 30
+    canonical: plant butter
+  - name: onion
+    unit: None
+    category: produce
+    quantity: None
+    canonical: onion
+  - name: garlic
+    unit: clove
+    category: produce
+    quantity: 4
+    canonical: garlic
+  - name: ginger
+    unit: tbsp
+    category: produce
+    quantity: 1
+    canonical: ginger
+  - name: birds eye chili
+    unit: None
+    category: produce
+    quantity: 1
+    canonical: birds eye chili
+  - name: garam masala
+    unit: tbsp
+    category: pantry
+    quantity: 1
+    canonical: garam masala
+  - name: turmeric
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: turmeric
+  - name: cumin
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: cumin
+  - name: coriander powder
+    unit: tsp
+    category: pantry
+    quantity: 1
+    canonical: coriander powder
+  - name: cayenne
+    unit: tsp
+    category: pantry
+    quantity: ½
+    canonical: cayenne
+  - name: tomatoes
+    unit: ml
+    category: produce
+    quantity: 600
+    canonical: tomatoes
+  - name: coconut cream
+    unit: ml
+    category: produce
+    quantity: 240
+    canonical: coconut cream
+  - name: sugar
+    unit: tbsp
+    category: pantry
+    quantity: ½
+    canonical: sugar
+  - name: sea salt
+    unit: None
+    category: pantry
+    quantity: None
+    canonical: sea salt
+tags:
+  - Asian
 ---
 
 # Vegan Tikka Masala
-
-## Source
-https://lovingitvegan.com/vegan-tikka-masala/
-
-## Ingredients
-
-### For the Tofu
-- 800g extra firm tofu, pressed 20–30 min
-
-### Vegan Yogurt Sauce (toss with tofu)
-- 150g raw cashews (1 cup)
-- 80ml water (⅓ cup)
-- 1 Tbsp lemon juice
-- 1 Tbsp apple cider vinegar
-- 2 tsp garam masala
-- ¼ tsp cayenne pepper
-- 1 tsp turmeric
-- 1 tsp salt
-- 1 Tbsp fresh ginger, grated
-- 4 cloves garlic, crushed
-
-### Tomato Sauce
-- 30ml vegan butter (2 Tbsp)
-- 1 medium onion, chopped
-- 4 cloves garlic, crushed
-- 1 Tbsp fresh ginger, grated
-- 1 birds eye chili, seeded and chopped
-- 1 Tbsp garam masala
-- 1 tsp turmeric
-- 1 tsp cumin
-- 1 tsp coriander powder
-- ½ tsp cayenne pepper
-- 600ml crushed tomatoes (2½ cups)
-- 240ml canned unsweetened coconut cream (1 cup)
-- ½ Tbsp coconut sugar
-- Sea salt to taste
 
 ## Instructions
 1. **Press tofu:** Use tofu press or plate + heavy weight. 20–30 min. Preheat oven to 200°C (400°F).
@@ -52,10 +145,3 @@ https://lovingitvegan.com/vegan-tikka-masala/
 8. Add crushed tomatoes and coconut cream. Simmer a few minutes. Reduce heat, stir in coconut sugar and salt.
 9. **Combine:** Fold baked tofu gently into sauce.
 10. Serve over basmati rice with fresh cilantro.
-
-## Tips & Notes
-- **Serves 4–6.** Restaurant-quality, ~45 min.
-- **Tofu:** Extra firm, well-pressed — critical for texture.
-- **Coconut sugar:** Balances acidity, doesn't make it sweet. Omit or use brown sugar.
-- **Fridge:** 3–4 days. **Freezer:** 2 months.
-- Nutrition per serve (excl. rice): 457 kcal, 23.2g carbs, 23.2g protein, 31.2g fat.
