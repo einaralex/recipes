@@ -1,40 +1,112 @@
+---
+type: concept
+title: Mediterranean Baked Sweet Potatoes
+source: https://minimalistbaker.com/mediterranean-baked-sweet-potatoes/
+ingredients:
+- name: medium sweet potatoes, scrubbed
+  quantity: 4
+  unit: None
+  canonical: sweet potatoes, scrubbed
+- name: olive oil
+  quantity: None
+  unit: None
+  canonical: olive oil
+  optional: false
+- name: salt
+  quantity: None
+  unit: None
+  canonical: salt
+  optional: false
+- name: chickpeas
+  quantity: 1
+  unit: can
+  canonical: chickpeas
+- name: tomatoes
+  quantity: 1
+  unit: cup
+  canonical: tomatoes
+- name: cucumber
+  quantity: ½
+  unit: None
+  canonical: cucumber
+  description: diced
+- name: onion
+  quantity: None
+  unit: None
+  canonical: onion
+- name: kalamata olives
+  quantity: ¼
+  unit: cup
+  canonical: kalamata olives
+  description: pitted sliced
+- name: parsley
+  quantity: 2
+  unit: tbsp
+  canonical: parsley
+  description: chopped
+  optional: true
+- name: lemon
+  quantity: 1
+  unit: tbsp
+  canonical: lemon
+  optional: false
+- name: olive oil
+  quantity: 1
+  unit: tbsp
+  canonical: olive oil
+  optional: false
+- name: salt
+  quantity: None
+  unit: None
+  canonical: salt
+  optional: false
+- name: pepper
+  quantity: None
+  unit: None
+  canonical: pepper
+  optional: false
+- name: tahini
+  quantity: ¼
+  unit: cup
+  canonical: tahini
+- name: lemon
+  quantity: 1-2
+  unit: tbsp
+  canonical: lemon
+  optional: false
+- name: warm water
+  quantity: 1-2
+  unit: tbsp
+  canonical: warm water
+  note: to thin
+- name: small clove garlic
+  quantity: 1
+  unit: None
+  canonical: clove garlic
+  description: minced
+  note: optional
+  optional: true
+- name: of salt
+  quantity: None
+  unit: pinch
+  canonical: of salt
+- name: parsley
+  quantity: None
+  unit: None
+  canonical: parsley
+  note: or cilantro
+  optional: true
+- name: sprinkle of cumin'atar
+  quantity: None
+  unit: None
+  canonical: sprinkle of cumin'atar
+  note: or za'atar
+- name: chili flakes
+  quantity: None
+  unit: None
+  canonical: chili flakes
+---
 # Mediterranean Baked Sweet Potatoes
-
-## Source
-https://minimalistbaker.com/mediterranean-baked-sweet-potatoes/
-
-## Overview
-Loaded baked sweet potatoes topped with a Mediterranean chickpea salad, tahini sauce, and fresh herbs. A vibrant, protein-rich meal that's naturally vegan and gluten-free.
-
-## Ingredients
-
-### Sweet Potatoes
-- 4 medium sweet potatoes, scrubbed
-- Olive oil
-- Salt
-
-### Chickpea Topping
-- 1 can (15 oz / 425g) chickpeas, drained and rinsed
-- 1 cup cherry tomatoes, halved
-- ½ cucumber, diced
-- ¼ red onion, finely diced
-- ¼ cup kalamata olives, pitted and sliced
-- 2 tbsp fresh parsley, chopped
-- 1 tbsp fresh lemon juice
-- 1 tbsp olive oil
-- Salt and pepper, to taste
-
-### Tahini Sauce
-- ¼ cup tahini
-- 1-2 tbsp lemon juice
-- 1-2 tbsp warm water (to thin)
-- 1 small clove garlic, minced (optional)
-- Pinch of salt
-
-### Garnish (Optional)
-- Fresh parsley or cilantro
-- Sprinkle of cumin or za'atar
-- Crushed red pepper flakes
 
 ## Instructions
 
@@ -57,19 +129,3 @@ Loaded baked sweet potatoes topped with a Mediterranean chickpea salad, tahini s
 10. **Drizzle:** Pour tahini sauce over the top
 11. **Garnish:** Sprinkle with fresh herbs, cumin, or red pepper flakes
 
-## Notes
-- Bake potatoes ahead: Prep up to 3 days in advance, refrigerate. Reheat at 180°C / 350°F for 15 min
-- Make it a bowl: Skip the potato, serve chickpea salad over greens with tahini sauce
-- Add protein: Top with roasted tofu cubes or hemp seeds
-- Tahini consistency varies by brand. Adjust water/lemon as needed
-- Chickpea salad keeps 2-3 days refrigerated
-- Make it spicy: Add harissa paste to chickpeas or drizzle of sriracha
-
-## Nutrition (per potato, serves 4)
-- Calories: ~380 kcal
-- Protein: 12g
-- Fiber: 10g
-
-## See Also
-- [[recipe-vegan-buddha-bowl|Vegan Buddha Bowl]]
-- [[recipe-chickpea-salad|Chickpea Salad]]

@@ -1,30 +1,96 @@
+---
+type: concept
+title: Stuffed Peppers
+source: https://www.wellplated.com/vegan-stuffed-peppers/
+ingredients:
+- name: large bell peppers, halved
+  quantity: 6
+  unit: None
+  canonical: bell peppers, halved
+- name: large seeds removed
+  quantity: 6
+  unit: None
+  canonical: seeds removed
+- name: quinoa
+  quantity: 1
+  unit: cup
+  canonical: quinoa
+  description: uncooked
+- name: black beans
+  quantity: 1
+  unit: can
+  canonical: black bean
+- name: corn kernels
+  quantity: 1
+  unit: cup
+  canonical: corn kernel
+  note: fresh, frozen, or canned; or canned)
+- name: tomatoes
+  quantity: 1
+  unit: can
+  canonical: tomatoes
+- name: onion
+  quantity: None
+  unit: None
+  canonical: onion
+  description: diced
+- name: garlic
+  quantity: 2
+  unit: clove
+  canonical: garlic
+  description: minced
+- name: olive oil
+  quantity: 1
+  unit: tbsp
+  canonical: olive oil
+  optional: false
+- name: cumin
+  quantity: 1
+  unit: tsp
+  canonical: cumin
+  optional: false
+- name: chili powder
+  quantity: 1
+  unit: tsp
+  canonical: chili powder
+  optional: false
+- name: bell pepper
+  quantity: ½
+  unit: tsp
+  canonical: bell pepper
+- name: cayenne
+  quantity: ¼
+  unit: tsp
+  canonical: cayenne
+  note: optional
+  optional: true
+- name: salt
+  quantity: None
+  unit: None
+  canonical: salt
+  optional: false
+- name: black pepper
+  quantity: None
+  unit: None
+  canonical: black pepper
+  optional: false
+- name: vegan cheese
+  quantity: ½
+  unit: cup
+  canonical: vegan cheese
+  note: optional
+  optional: true
+- name: cilantro
+  quantity: None
+  unit: None
+  canonical: cilantro
+  optional: false
+- name: lime wedges
+  quantity: None
+  unit: None
+  canonical: lime wedges
+---
 # Stuffed Peppers
-
-## Source
-https://www.wellplated.com/vegan-stuffed-peppers/
-
-## Overview
-Colorful bell peppers stuffed with a savory blend of quinoa, black beans, corn, and spices. A satisfying, protein-packed plant-based meal.
-
-## Ingredients
-
-### Stuffed Peppers
-- 6 large bell peppers (any color), halved and seeds removed
-- 1 cup quinoa, uncooked
-- 1 can (15 oz / 425g) black beans, drained and rinsed
-- 1 cup corn kernels (fresh, frozen, or canned)
-- 1 can (14 oz / 400g) diced tomatoes, drained
-- 1 small onion, diced
-- 2 cloves garlic, minced
-- 1 tbsp olive oil
-- 1 tsp cumin
-- 1 tsp chili powder
-- ½ tsp smoked paprika
-- ¼ tsp cayenne pepper (optional)
-- Salt and black pepper, to taste
-- ½ cup vegan cheese shreds (optional)
-- Fresh cilantro, for garnish
-- Lime wedges, for serving
 
 ## Instructions
 
@@ -39,18 +105,3 @@ Colorful bell peppers stuffed with a savory blend of quinoa, black beans, corn, 
 9. **Optional cheese:** Remove foil, sprinkle vegan cheese on top. Bake uncovered 5 min more until melted
 10. **Serve:** Garnish with cilantro, lime wedges on the side
 
-## Notes
-- Prep ahead: Make filling up to 2 days ahead, stuff and bake when ready
-- Freezer friendly: Assemble unbaked, freeze up to 3 months. Thaw overnight, bake 45-50 min
-- Protein boost: Add extra black beans or stir in 1 cup cooked lentils
-- Make it spicy: Add diced jalapeño or extra cayenne
-- Serving suggestion: Pair with avocado slices or vegan sour cream
-
-## Nutrition (per stuffed pepper half)
-- Calories: ~220 kcal
-- Protein: 8g
-- Fiber: 6g
-
-## See Also
-- [[recipe-lentil-ragu|Easy Lentil Ragu]]
-- [[recipe-vegan-chili|Vegan Chili]]

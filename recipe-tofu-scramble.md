@@ -1,32 +1,119 @@
+---
+type: recipe
+title: Tofu Scramble
+tags:
+  - Breakfast
+source: https://www.noracooks.com/tofu-scramble/
+ingredients:
+- name: tofu
+  quantity: 1
+  unit: block
+  canonical: tofu
+  description: extra firm
+  note: crumbled
+- name: olive oil
+  quantity: 1
+  unit: tbsp
+  canonical: olive oil
+  optional: false
+- name: onion
+  quantity: 1
+  unit: None
+  canonical: onion
+  description: diced
+- name: garlic
+  quantity: 2
+  unit: clove
+  canonical: garlic
+  description: minced
+- name: turmeric
+  quantity: 1
+  unit: tsp
+  canonical: turmeric
+  note: for color
+  optional: false
+- name: cumin
+  quantity: ½
+  unit: tsp
+  canonical: cumin
+  optional: false
+- name: black salt
+  quantity: ¼
+  unit: tsp
+  canonical: black salt
+  note: kala namak
+  optional: false
+- name: nutritional yeast
+  quantity: 2
+  unit: tbsp
+  canonical: nutritional yeast
+  note: adds cheesy flavor
+  optional: false
+- name: soy sauce
+  quantity: 2
+  unit: tbsp
+  canonical: soy sauce
+  note: or tamari
+  optional: false
+- name: plant-based milk
+  quantity: 2
+  unit: tbsp
+  canonical: plant-based milk
+  note: unsweetened
+  optional: true
+- name: black pepper
+  quantity: None
+  unit: None
+  canonical: black pepper
+  optional: false
+- name: parsley
+  quantity: 2
+  unit: tbsp
+  canonical: parsley
+  description: chopped
+  note: or chives
+  optional: true
+- name: spinach
+  quantity: None
+  unit: None
+  canonical: spinach
+  description: chopped
+  note: optional add-in
+  optional: true
+- name: tomato
+  quantity: None
+  unit: None
+  canonical: tomato
+  description: diced
+  note: optional add-in
+  optional: true
+- name: mushroom
+  quantity: None
+  unit: None
+  canonical: mushroom
+  note: optional add-in
+  optional: true
+- name: bell pepper
+  quantity: None
+  unit: None
+  canonical: bell pepper
+  description: diced
+  note: optional add-in
+  optional: true
+- name: vegan cheese
+  quantity: None
+  unit: None
+  canonical: vegan cheese
+  note: optional topping
+  optional: true
+- name: hot sauce
+  quantity: None
+  unit: None
+  canonical: hot sauce
+  note: or sriracha
+  optional: true
+---
 # Tofu Scramble
-
-## Source
-https://www.noracooks.com/tofu-scramble/
-
-## Overview
-A quick, flavorful scrambled tofu that mimics scrambled eggs. Perfect for breakfast burritos, toast, or on its own. High protein, ready in 15 minutes.
-
-## Ingredients
-
-### Scramble
-- 1 block (14 oz / 400g) extra-firm tofu, pressed and crumbled
-- 1 tbsp olive oil
-- ½ small onion, diced
-- 2 cloves garlic, minced
-- 1 tsp turmeric (for color)
-- ½ tsp cumin
-- ½ tsp paprika
-- ¼ tsp black salt (kala namak) — gives eggy flavor
-- 2 tbsp nutritional yeast
-- 2 tbsp soy sauce or tamari
-- 2 tbsp plant-based milk (unsweetened)
-- Black pepper, to taste
-- 2 tbsp fresh parsley or chives, chopped
-
-### Optional Add-Ins
-- Spinach, diced tomatoes, mushrooms, bell peppers
-- Vegan cheese shreds
-- Hot sauce or sriracha
 
 ## Instructions
 
@@ -39,20 +126,3 @@ A quick, flavorful scrambled tofu that mimics scrambled eggs. Perfect for breakf
 7. **Add liquid:** Pour in soy sauce and plant milk. Cook 3-5 min until liquid absorbs and tofu firms slightly
 8. **Finish:** Season with black pepper. Garnish with fresh herbs
 9. **Serve:** Immediately while warm
-
-## Notes
-- Black salt (kala namak) is key for eggy flavor. Find at Indian grocery stores or online
-- Don't over-crumble tofu — leave some larger chunks for texture
-- Use extra-firm tofu for best texture (medium/soft will get mushy)
-- Storage: Refrigerate up to 4 days. Reheat in skillet or microwave
-- Freezer: Not recommended — texture degrades
-- Make it a burrito: Wrap in warm tortilla with avocado, salsa, hot sauce
-
-## Nutrition (per serving, serves 3-4)
-- Calories: ~180 kcal
-- Protein: 14g
-- Fiber: 3g
-
-## See Also
-- [[recipe-vegan-frittata|Vegan Frittata]]
-- [[recipe-vegan-breakfast-burrito|Vegan Breakfast Burrito]]
