@@ -83,11 +83,11 @@ ingredients:
     category: produce
     quantity: ~120
     canonical: celery
-  - name: 'avocados, and'
+  - name: avocado
     unit: None
     category: produce
     quantity: 2
-    canonical: 'avocados, and'
+    canonical: avocado
 tags:
   - Salad
 ---
